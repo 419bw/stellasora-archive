@@ -3,7 +3,7 @@
  "counts": {
   "empty_segment_skipped": 1,
   "jump_index_out_of_range": 1,
-  "segment_without_chat_row": 41,
+  "segment_without_chat_row": 42,
   "unbalanced_choice": 3
  },
  "categories": {
@@ -58,6 +58,10 @@
    },
    {
     "stem": "PM12001",
+    "gid": "08"
+   },
+   {
+    "stem": "PM12101",
     "gid": "08"
    },
    {

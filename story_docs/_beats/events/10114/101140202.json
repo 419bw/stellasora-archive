@@ -1,0 +1,1023 @@
+{
+ "heading": "# 02 抵达甜酿村",
+ "info_title": "关卡信息",
+ "info": [
+  "- **所属活动**：百花缭乱，甜酿飘香（活动编号 10114）",
+  "- **关卡 ID**：`101140202`",
+  "- **AVG 剧本**：`STev_14_02`",
+  "- **关卡描述**：当浮一大白！"
+ ],
+ "recap": "抵达甜酿村后，枫先是帮你从村民的“热情包围圈”中脱困。但随后在聊天中，你察觉到枫似乎在隐藏着什么，于是便决定暂时留在村中……",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "抵达甜酿村后，枫先是帮你从村民的“热情包围圈”中脱困。但随后在聊天中，你察觉到枫似乎在隐藏着什么，于是便决定暂时留在村中……",
+  "episode": "第二话",
+  "title": "抵达甜酿村"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "精明的进货商",
+   "text": "这批原味甜酿，我倒是可以按定价多要几箱。不过——这百花甜酿能不能送我一箱解解馋呀？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "那当然没问题！您可是我们的老主顾，别说一箱了，这次破例送给您两箱！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "对了，我这儿还有三张花田的门票。哪天您有空了，不妨带上夫人和千金去散散心吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "精明的进货商",
+   "text": "哎呀，又送酒又送门票的，多不好意思啊。不过既然是您的心意，那我就不跟您多客气了，正好抽空多陪陪家人。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热情的村民",
+   "text": "来喽来喽！刚出窖的甜酿！口味齐全，应有尽有，走过路过不要错过啊！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好热闹啊……！今天是什么特殊的日子？还是说，这儿平时就这样？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "现在正值甜酿出货的旺季，大把的游客从大老远专程赶来，就为尝这一口鲜。一年到头，也就这个时节才会热闹成这样。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "诶……？您是……要是我没认错，您就是帮菲莱公司赢下星塔招标的那位魔<r=BOSS></r>王吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "呃……我们以前见过？我实在想不起来，真是对不住了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "您这是哪儿的话！虽然没当面见过，可我在报纸上见过您的尊容！魔<r=BOSS></r>王的大名，早就传到我们村了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热情的村民",
+   "text": "诶？！那个大名鼎鼎的魔<r=BOSS></r>王本人来了？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "啊，原来如此！魔<r=BOSS></r>王肯定是代表菲莱公司，专程来品鉴我们的甜酿的！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "怎么突然就得出这种结论了？！我可一句都没说过是代表公司来的！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "你们误会了，其实我是来找……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热情的村民",
+   "text": "欢迎来到甜酿村！魔<r=BOSS></r>王要是肯尝一口，今年的甜酿就等于拿到了官方品质背书啊！来来，您敞开了喝，多喝点！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "等、等等，天大的误会啊？！我这种小白哪喝得出甜酿的好坏啊！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "魔<r=BOSS></r>王您这边请！尝尝我们家的招牌甜酿！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "啊……那个，呃……大家的好意我心领了，不过……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "和蔼的村民",
+   "text": "请尝尝我们家的蜜月甜酿！今年我偷偷加了点红糖提味！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "可爱的村民女孩",
+   "text": "魔<r=BOSS></r>王～！这个也很好喝哦～！是新口味哦～！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "呜哇，要是被灌下这么多，找到枫姐之前，我就先得喝趴下……！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "但如果不喝，未免也太扫兴了……这要我如何是好啊……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "哎呀哎呀，大家可别太为难魔<r=BOSS></r>王哦？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "枫大师……！您怎么来了？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "诶？枫姐？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "可爱的村民女孩",
+   "text": "是枫姐姐～！！快来尝尝我们家的新口味吧～！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "和蔼的村民",
+   "text": "枫小姐！！今年这批货我相当有信心！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯？是我的错觉吗——他们怎么比刚才招待我还殷勤？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "好了好了，谁都别想偷跑。枫大师会挨个儿公平品鉴的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "品、品鉴……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "是啊。枫大师是公认最权威的甜酿品鉴师。平时我们都把新酿寄去请她鉴赏，没想到她今天竟会亲自莅临……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原、原来如此……枫姐还是个甜酿品鉴师啊。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "难怪大家都拼命想让她尝自家的甜酿……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "请问，莫非二位是熟人？听枫大师刚才的口气像是认识魔<r=BOSS></r>王。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "何止认识，我们可是很要好的朋友哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "对吧~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫、枫姐……？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "我看你被这么多人围着，正发愁喝不完对吧……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不愧是枫姐……什么都瞒不过你。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呵呵，接下来就交给姐姐我吧♪",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "各位，实在不好意思，魔<r=BOSS></r>王今天还有一些要紧的工作。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": {
+    "cn_f": "所以就由我来替她品尝吧。",
+    "cn_m": "所以就由我来替他品尝吧。"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "哦哦！说的也是！魔<r=BOSS></r>王这样日理万机的大人物喝太多确实误事！抱歉，是我们欠考虑了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热情的村民",
+   "text": "哇！竟然能看到枫大师在现场品鉴，真是太幸运了！那、那就拜托您了！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "嗯，全都包在我身上吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "这么多甜酿要全部喝一遍吗？再怎么说也太勉强了……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "嗅嗅……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "诶？就轻轻闻了一下？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热情的村民",
+   "text": "怎、怎么样……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "前段清爽，中段有淡淡的果酸，收尾干净利落。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "是薄荷甜酿对吧。本地薄荷发酵十一天，加一点柠檬——很正统的做法呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "不过……最后兑了鲜榨的薄荷汁，香气有些太刺鼻了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "下次换成兑薄荷水试试，整体口味和香气都会更平衡。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热情的村民",
+   "text": "不愧是枫大师……各种细节都了如指掌！下次我就用薄荷泡的水来试试！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "和蔼的村民",
+   "text": "嘿嘿，下一个轮到我了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "嗯……这款蜜月甜酿，香气很柔和呢。不只是甜，还有一层相濡以沫的醇厚。这个改良做得真不错。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "可以加一点橙皮，层次会更丰富。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "接下来是这杯，古法甜酿。香气很稳重，只是过滤得还不够干净。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "杯底残留的沉淀物，压住了本该透出来的香气。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哎呀？这是本季的百花甜酿吧。香气层层递进，品质也没得说。一如既往，完全挑不出毛病。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "光靠嗅觉就能说得头头是道……好久没亲眼见了，枫大师的本事还是如此令人叹服啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "最后这杯是……菠萝？新口味的甜酿吗…………！不对，比起甜酿，更像气泡饮料呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "可爱的村民女孩",
+   "text": "这是爸爸妈妈新捣鼓出来的果味甜酿，甜酿的麦香风味还在，但是喝再多也不会晕乎乎哦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "喝再多也不会晕乎乎？那我也尝尝……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "这个味道……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "可爱的村民女孩",
+   "text": "怎么样怎么样？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "很好喝哦！完成度丝毫不逊色于百花甜酿！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "真、真的吗？！让我们也尝尝！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "卖甜酿的村民",
+   "text": "哇啊……好香啊……味道、和创意都没得挑……到底是怎么酿出来的……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "趁大家的心思都在甜酿上，我们找个安静的地方慢慢聊吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "枫牵起我的手，把我带出了人群。没多久，我们找到了一家清静的餐馆。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "所以……枫姐是什么时候变成“甜酿品鉴大师”的？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呵呵，大师什么的也太夸张了。只是个人的小爱好而已。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "闻一闻就能把七八道工序说得一字不差……这也叫小爱好？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "嗯……真的没什么大不了的哦？多喝多学习，这些年下来自然就记住了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此……没想到枫姐还有这么一面，真让我意外。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "是吗？谁都会有令人意外的一面吧？比如说，某个能拯救整个菲莱的人，却会被小小一杯甜酿弄得手足无措——对吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "啊哈哈……这件事你就忘了吧……啊，对了。我过来其实是有件事想问你。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "嗯？什么事呀？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐为什么会来甜酿村？总不会是为了品鉴甜酿吧？我听说平时都是他们把新酿寄给你的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "每年一到这时候，甜酿村就会涌进一大批外来的商人和中间商……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "其中还会混进来一些不安好心的人。有想恶意压价的，有想偷配方的，甚至还有专门盯上商人的山贼。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "村里不太平，所以甜酿村的村长除了请我品鉴，还另外托我在村里巡逻。说白了，就是个临时保镖~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "那刚才你会出现，是因为……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "巡逻时听见这边闹哄哄的，就赶过来了。结果什么事没有，还顺便品鉴到了那么多甜酿，一举两得♪",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐真是闲不下来啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呵呵，大概是以前到处打工养成的习惯吧~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "对了，那魔<r=BOSS></r>王你又是来做什么的？应该也不是为了甜酿吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "在枫姐面前果然藏不住事……还是老实说吧。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……其实是小禾她们委托我来找你的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "诶？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "她们说你离家出走了，急得像热锅上的蚂蚁一样。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "离家出走？我……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不是吗？小禾说她跟你大吵了一架……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哎呀。看来是小禾误会了呢……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "吵是吵了，可我哪是离家出走啊。字条上不是写了别担心我吗……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "写了也会担心的啊。你只写了去哪儿，没写去干什么。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "……走得急，没顾上写那么细。总之不用担心我啦，这边忙完了我就回去。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "不过，还是谢谢你特意跑一趟。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "对了，甜酿村的特产你还没尝过吧？除了甜酿，这儿还有用各种鲜花调味的酸奶，很好吃哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "不好意思，能给我们看下菜单吗～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "和枫姐吃饭的时候，我没看出什么异样。之后她回到岗位上，我买好特产，准备回协会之家。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……呼，看来只是场误会。没出什么事就好。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "对了，先给小禾她们报个平安。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "喂？魔<r=BOSS></r>王？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，是我。我今晚就回去。大扫除有在认真做吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "当、当然啦！不过鲨鲨咬咬伯爵失踪了，所以暂时停工……等等？！你说你今晚就回来？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "对啊，怎么了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那就是说，你找到枫姐了？！你们现在在一起吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "现在没在一起，不过中午一起吃了饭……\n咦？枫姐没联系过你们？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "根本没有啊……！等等，我去问问冬香她们！说不定是联系了其他人！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……知道了。我等着，你先别急。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "奇怪……换成平时的枫姐，早就该联系大家把误会解开了。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "久等了。冬香和夏花那边也说没收到……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "这样啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不是吗？小禾说她跟你大吵了一架……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哎呀。看来是小禾误会了呢……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "回想起来，刚才提到小禾的时候，枫的反应有点心虚的感觉……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不太像是在生气……倒像是有点内疚？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "果然……还在生我的气吧……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "绝对不会的。我向你保证。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐为什么要躲着大家，我留在村里再查查。你们别担心，别忘了继续大扫除哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "形迹可疑的男人",
+   "text": "快到甜酿村了。真的确定没危险？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "形迹可疑的女人",
+   "text": "嗯，至少数据是这样显示。目标多少有点魔法天赋，但战斗经验几乎为零。用不着担心。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "形迹可疑的女人",
+   "text": "倒是村里的护卫需要留意。听说他们雇了个身手相当不错的旅人。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

@@ -1,0 +1,1036 @@
+{
+ "heading": "# 07 再见了，帕帕……",
+ "info_title": "关卡信息",
+ "info": [
+  "- **所属活动**：百花缭乱，甜酿飘香（活动编号 10114）",
+  "- **关卡 ID**：`101140209`",
+  "- **AVG 剧本**：`STev_14_07`",
+  "- **关卡描述**：那片永不凋谢的花田，即将凋亡。"
+ ],
+ "recap": "虽击败了敌人，但你们通过杏子的检查发现，帕帕并非身患疾病，而是作为返祖的嘭嘭鱼，必须回到水中生活。虽说有些不舍，但为了帕帕的身体，大家最终还是决定送别帕帕。",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "虽击败了敌人，但你们通过杏子的检查发现，帕帕并非身患疾病，而是作为返祖的嘭嘭鱼，必须回到水中生活。虽说有些不舍，但为了帕帕的身体，大家最终还是决定送别帕帕。",
+  "episode": "第七话",
+  "title": "再见了，帕帕……"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "可可",
+   "text": "嗷……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "可可！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（吱哈哈，多亏那群蠢贼，你们早就不剩什么力气了吧？）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（先把那个小不点给收拾掉。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱！（是！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "想得美！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱吱！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "展开吧——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呃——！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱嘎？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "希尔弗",
+   "text": "有破绽——哈！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱！吱吱吱！！（居然搞偷袭，人类真卑鄙！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "希尔弗",
+   "text": "枫小姐，你没事吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "魔力……已经快要见底了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "不过别担心，姐姐我还能战斗。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "帕帕",
+   "text": "帕……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱！吱吱吱！！（喂，帕帕。跟这群无毛猴玩了这么久的过家家，你也该玩腻了吧。快回来给我们当园丁！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（不过在你回来之前，得先当一阵子我们的沙包吱。这十年的怨气，我要一次性全讨回来。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "退下！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（……喂，那边那只橘毛猴子，给这只粉毛猴子翻译一下我的话。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（告诉她别白费力气了吱。现在放下盾牌、乖乖交出帕帕，还能留你们一条小命吱。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "放下……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "既然如此，不如把这当成一个好机会，试着去寻找一些能让你打心底里沉迷其中的事情怎么样？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "…………",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "放下……是不可能的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱？（你说什么？）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "因为——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "嗯，从今天起我们就是一家人了",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "说起来，我还没问你叫什么名字呢",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "我叫……小禾。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呵呵，真是个好名字。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "姐姐，这些玩偶，全是姐姐做的吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哎？嗯……这些都是我一个人无聊的时候，随手做着玩的，不是什么了不起的东西啦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没这回事，很厉害哦！小禾从没见过这么可爱的玩偶！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "…………",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "下次要是一个人很无聊的话……小禾来陪姐姐玩。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "姐姐已经不再是孤单一人了哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "小禾填补上了我内心的空缺，我之前从未有过如此幸福又充实的感觉！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "所以……只要今后还有人需要我，只要还有人愿意接受我的庇护——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "我就会作为一个“姐姐”战斗到最后！！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱！吱吱吱！！（吱——那个粉毛女人周围的气场，怎么突然变得这么恐怖！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（怕什么！她已经被我们包围了，对手只有一个人还不快动手吱！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱！吱吱吱！！（是、是的吱！！！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠",
+   "text": "吱！吱吱吱！！（吱……木棍被……？！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "太好了，魔力全都恢复了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（……可恶，刚才一直在虚张声势，原来是为了拖时间吗？！卑鄙的无毛猴吱！！！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（咳咳咳，这又是什么，什么都看不见了吱！！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "抱歉，我来晚了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "魔<r=momowang>魔</r>王！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "魔王？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐，趁烟还没散，把那些树树鼠都收拾掉吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！（咳咳咳，得赶紧找个地方躲起来……）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "吱吱喳喳的，吵死人了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱？！（你、你是谁？！！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "翡冷翠",
+   "text": "区区一只树树鼠，竟敢拿武器指着我？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "赶来的村民",
+   "text": "快看！在那边！！枫大师，魔<r=BOSS></r>王！还有帕帕！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "赶来的村民",
+   "text": "是树树鼠！千万别让它们跑了！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "树树鼠老大",
+   "text": "吱！吱吱吱！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "翡冷翠",
+   "text": "看来，已经可以收手了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "三面合围之下，敌人转瞬间便被清理干净。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "虽有少数逃回密林，但这次事件的元凶——土匪头目与树树鼠老大都双双落网。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "只是，现在还没到庆祝胜利的时候……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "杏子，帕帕怎么样了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "杏子给它敷了药草，配合希尔弗姐姐的魔法……总算是让帕帕有了点精神。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "帕帕",
+   "text": "帕……帕帕……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "它说什么？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "水……它说想喝水……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "快、快拿水来！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "村民们纷纷掏出自己的水壶递过去。几口下肚，可帕帕依旧瘫软在地，看来光是喝水似乎不太管用。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "泡泡",
+   "text": "噗，噗噗噗！噗噗，噗，噗噗噗！噗，噗噗噗！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "诶？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "泡泡说了什么？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "泡泡说……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "泡泡说，帕帕可能是一种特殊的嘭嘭鱼。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "它说嘭嘭鱼里偶尔会出现这样特殊的孩子。一旦长大，就要像老祖宗那样重新回到水里生活，这是真的吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "翡冷翠",
+   "text": "原来是“返祖现象”……\n也就是说，魔物的身上出现了其祖先的特征。不少旅人都见过类似的情形。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "也就是说，只要把帕帕送去大湖，它就能好起来吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "嗯，应该是这样没错。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "见杏子点头，村民们开始低声议论。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "希尔弗",
+   "text": "这样一来，村里的花田就会丧失魔力的滋养，百花甜酿自然也会断供。考虑到这将会带来的经济损失……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "可有时候……人们也会抛开利益的得失，听从内心那些更重要的声音做出选择。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "希尔弗",
+   "text": "嗯？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "…………",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "只要能让帕帕好起来，那就按杏子说的办吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "村长的一句话，为全场的议论画上了句号。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "毕竟这世上，再也没有什么，比朝夕相伴的家人的生命更宝贵的东西了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "恍然大悟的村民",
+   "text": "对啊，我们可是朝夕相伴的家人。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "感慨万千的村民",
+   "text": "这么说来，这孩子真的在一直默默守护着我们呢……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "恍然大悟的村民",
+   "text": "是啊，我女儿的生日，正好是帕帕来到村子里的那天。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "恍然大悟的村民",
+   "text": "她第一次出门的时候，帕帕还在花田里陪她玩捉迷藏。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "感慨万千的村民",
+   "text": "可恶……根本没什么好犹豫的。哪怕是为了花田，我竟然真的动过把帕帕留下来的念头……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "感慨万千的村民",
+   "text": "那我跟抢走帕帕的土匪有什么两样！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "会纠结也是人之常情。可是你们已经选好了自认为正确的那条路，不是吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "感慨万千的村民",
+   "text": "是啊……帕帕对我们来说，不只是浇灌出“永不凋谢的花田”的恩人……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "恍然大悟的村民",
+   "text": "帕帕也是我女儿的玩伴……更是我们全村人共同的孩子。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "孩子长大了，总会有离家的那一天，凭着自己的力量去展翅高飞。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "…………",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "我们也该放手了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "帕帕",
+   "text": "帕……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "帕帕说，它放心不下你们，如果它走了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "没事的，帕帕。花田和百花甜酿，都不用你操心。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "村长爷爷，你怎么知道帕帕说了什么？难道……村长爷爷也听得懂魔物说话吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "帕帕和村民们朝夕相处，虽然语言不通，但彼此的心是互通的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "时间还多。我们可以慢慢想办法的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "帕帕",
+   "text": "帕帕……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "温柔的村民",
+   "text": "帕帕，别再为我们操心了。这么多年……你帮了我们太多了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爽朗的村民",
+   "text": "是啊！往后就多为自己想想吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "天真的女孩",
+   "text": "帕帕，到了大湖里也要多交新朋友哦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "温柔的村民",
+   "text": "别忘了要好好照顾自己呀~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "那片你精心浇灌出来的花田，我们也会继续照料下去的。要是哪天想家了，随时欢迎你回来。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爽朗的村民",
+   "text": "当然，我们也会定期去你那边看你的！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "帕帕",
+   "text": "帕……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "帕帕",
+   "text": "帕帕，帕帕！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "杏子",
+   "text": "帕帕说，在村里受了大家好多照顾。它绝对不会忘记甜酿村的大家！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "也就是说，帕帕答应搬去大湖了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯……看来是这样。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "甜酿村村长",
+   "text": "好，那事不宜迟！年轻人都来搭把手，把帕帕抬上车，我们一起送它去大湖！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "村民们",
+   "text": "哦哦——！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "魔王，我们也去帮忙吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，好呀。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "一路上，大家轮流推着推车，在崎岖泥泞的小道上缓缓前行。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "帕帕趴在车厢里，不时从帘子后探出头，用脸蹭一蹭路边伸来的手。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "而村民们脸上那依依不舍的表情，也在这段送别的路途中，逐渐缓和了下来。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "当他们回到甜酿村，微凉的夜风随夜色一同落下之时。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "那个无法逃避的问题，再次被摆上了台面——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "今夜一过，那片永不凋谢的花田，也将伴随着甜酿村的出货季，一同落下帷幕。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

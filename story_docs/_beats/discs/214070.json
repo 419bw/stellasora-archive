@@ -1,0 +1,855 @@
+{
+ "heading": "# 乐在其中",
+ "info_title": "唱片信息",
+ "info": [
+  "- **唱片 ID**：`214070`",
+  "- **关联角色**：枫",
+  "- **AVG 剧本**：`CG_disc4070`"
+ ],
+ "recap": "她们的笑容，便是我的幸福。为了重要之人而奔波，乐在其中。",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "她们的笑容，便是我的幸福。为了重要之人而奔波，乐在其中。",
+  "episode": "记忆回想",
+  "title": "乐在其中"
+ },
+ "appendix": {
+  "title": "唱片附文（DiscIP 表 StoryDesc 原文）",
+  "note": "与上面的 AVG 剧本是两份文本：这段是唱片自带的散文，剧本里没有对应的台词。",
+  "prose": "黄昏渐渐浸染天空，结束了一日的兼职，差不多也到该乘车回家的时候了。\n而从商店到车站，总会经过那栋有些破旧的老楼。\n泛白的墙砖前，红色的枫叶格外醒目。\n只是顶楼的阁楼窗已经很久没有打理过了，早已蒙上了一层薄薄的灰。\n但那里也曾热闹过，曾是女孩们的家。\n作为女孩们的姐姐，枫也曾为了支撑起这个小小的家，昼夜奔波。\n\n”为了珍视之人奔波，乐在其中。”\n这并非谎言。\n但同时，身体上的疲惫也不是谎言。\n从小到大，她既用肩膀撑起过浸满汗水的工装，也用纤细的手指端过盛满食物的盘子……\n还体会过在柜台前一站就是一整天，直到双腿失去知觉的感觉，直到深夜才能喘息片刻。\n这些疲惫，她每一样都亲身体会过。\n但这只是身体上的疲惫，远远压不垮她心底的满足。\n\n不光是满足……\n还有庆幸。她庆幸自己能以这种方式，参与珍视之人的人生。\n在那之前，她一直是一个人……\n直到那个绿色头发的女孩推开阁楼的门扉，她的生活才有了不同的色彩。\n之后，随着季节推移，色彩也渐渐累积……\n所以，为了这份色彩，她甘愿奉献。\n\n当然，奉献并不是单方面的。\n毕竟奉献这个词，似乎天生带有些疏离感。\n就好像“我要为了你，放弃些什么”一样。\n这份亏欠迟早会悄悄横亘在人与人之间。\n成为一道看不见的距离。\n但花令旅团之间，并不存在这样的距离。\n枫的付出，是不求任何结果的。\n她不会将同伴们的成长、微笑、成就视作她付出后换来的回报。\n那些付出对她而言，就已经是幸福本身了。\n\n所以，哪怕大家没能成为出色的大人。\n但只要因为枫的努力，她们能拥有一方相互依偎的小屋。\n枫就能找到对抗疲惫的力量，继续前进。\n这就是她始终乐观的秘密——\n因珍视之人的幸福，而感到幸福。\n\n黄昏渐渐浸染天空，晚风吹过，阁楼窗台上边的蛛网微微摇晃。\n季节一个接一个逝去，然而有些东西，不会改变。\n泛白的墙砖前，红色的枫叶格外醒目……\n而少女，\n乐在其中。"
+ },
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "请问有人在家吗……等一下，怎么是小禾在做饭？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "谁啊这么没礼貌？！我也是会做饭的好不好～……咦？这不是魔<r=BOSS></r>王嘛。欢迎欢迎～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "难不成今天的太阳打西边出来了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "行了行了，我偶尔也会想要亲自下厨啊～……唉，不过如果没人吃的话就没意义了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯？这话是什么意思……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "冬香",
+   "text": "师……师父？！您来了啊！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "小禾！魔<r=BOSS></r>王来了怎么也不喊我们一声……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "咦？夏花手指上怎么缠着绷带？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "夏花，你的手……做委托的时候受伤了吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "啊，这个？没什么啦。只是做饭的时候不小心切到了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "夏花也在做饭？难道大家也想要给枫姐庆祝生日吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "差不多吧……咦？这么说魔<r=BOSS></r>王也是为了枫姐来的？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯。我也想给枫姐过生日，可是这两天完全联系不上她。所以才上门来问问你们。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我们本来打算早早起床，为枫姐准备一份惊喜礼物的。结果她接了一整天的兼职，一大早就出门了……真是的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "不过我们也不想打扰枫姐工作，打算在家做一顿豪华大餐，等她晚上回来再好好庆祝……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "冬香",
+   "text": "枫前辈好像忘了今天是自己的生日……心链也一直不回……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此……夏花，你知道枫姐去哪里打工了吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "……知道是知道， 你这是要过去找她吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，说不定我也能帮上点忙，早点忙完也能让枫姐早点回家。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "魔<r=BOSS></r>王……谢谢你。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "之后，从夏花那里得知了枫姐此刻应该正在托儿所打工后，我便动身前往了那里——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "激动的男孩",
+   "text": "哦哦哦！魔<r=BOSS></r>王来了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "激动的女孩",
+   "text": "诶？！魔<r=BOSS></r>王，是那个魔<r=BOSS></r>王吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "等、等一下——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "我踏进托儿所的大门，刚要四处寻找枫姐的身影，转眼就被孩子们团团围住。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "呃啊、枫姐救我……！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "好啦好啦，小朋友们，已经到午睡时间了哦~排好队准备上床睡觉喽～魔<r=BOSS></r>王最喜欢守规矩的小朋友了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "啊啊，得救了……没想到居然这么多小朋友都认识我。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呵呵，没想到吧？魔<r=BOSS></r>王在小朋友里也很受欢迎哦。对了，你来托儿所有什么事吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，其实是这样的——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "园长",
+   "text": "小枫，辛苦了。这是你今天的工资。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "谢谢您～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "园长",
+   "text": "小枫一直以来都是孩子们可靠的大姐姐呢。和以前一样，一点都没变。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "以前？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "园长",
+   "text": "嗯。小枫当上旅人之前，就一直在我这边帮忙了。以前她身边还总是跟着两个小不点呢～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "两个小不点……哦，应该是小禾和夏花吧。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "是啊，真怀念那个时候呢～啊，下一份工作的时间快到了。园长老师，今天我就先告辞了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "园长",
+   "text": "哎呀，快去吧，可别耽误你了。咱们下次有机会再一起叙叙旧吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呼~总算忙完了。对了，魔<r=BOSS></r>王刚才想说什么来着？咱们一起边吃便当边说吧，再过半小时，我就得去打下一份工了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不用了，我已经吃过午饭了。话说枫姐今天怎么会这么忙啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "难得今天没有旅人的工作，我就安排好了一堆兼职。努力工作心里才踏实嘛！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "看她这个样子……好像真的忘了生日这回事。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "那姐姐就开动喽~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐总是打这么多份工，难道真的很缺钱吗？而且这便当盒看起来也相当有年头了——",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "呵呵，你是不是在想，这个便当盒已经旧得不成样子了啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "哈哈，果然被枫姐看穿了。真的不准备换个新的吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "嗯！我打算用到坏掉再考虑。小禾特意给我贴上去很多可爱的小贴纸，所以我一直舍不得换掉~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此……我还以为花令旅团遇到什么困难了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "没有哦，我们好着呢~这不是马上就要入冬了嘛，我想送给大家一身暖和的睡衣。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "但这毕竟是我这个当姐姐的心意，也不太好去动大家一起赚的钱。最近就趁着休息日多接了几个兼职。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "是这么一回事啊，那我就放心了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "可是难得过一次生日，要是大家的心意传达不到的话就太可惜了。那我还等什么，必须要顶上去帮枫姐一把！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐，下午的兼职我可以来帮忙吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哎？可这是我擅自接下的工作，怎么好意思麻烦你……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "其实我今天很闲啦，不用放在心上。就当是体验生活，顺便考察一下菲莱的风土人情喽～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "是吗？那……那就拜托你了。不过魔<r=BOSS></r>王平时要处理那么多事情，应该也很累吧，千万别勉强自己哦？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "没事。我自己的身体状况，我心里有数——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "话音刚落，我的肚子就不争气地叫了一声。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哎呀呀~刚才是谁说已经吃过午饭了？呵呵，还好今天多做了一点。来，分你一半~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "我还没来得及客气上两句，枫姐就利落地分好了便当。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐！太多了太多了，这哪里是一半啊……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "魔王还正在长身体呢。既然要帮我打工，就得先把肚子填饱才有力气干活嘛！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我应该早就过了长身体的时候吧……不过，这可是枫姐的一番心意——",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好耶！那我就不客气了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "吃完午饭后，我们准时开启了下午一连串的“兼职之旅”。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "这是您订购的种子和肥料。总共三千两百朵拉。请收好～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "冰淇淋苏打和布丁芭菲来了！魔<r=BOSS></r>王！可以拜托你去处理五号桌的订单吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "继续倒！放心继续倒车！木材要卸到这个仓库！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "就这样在我们两人的共同努力下，天黑之前便结束了所有兼职——买好了做睡衣的材料，我们踩着被夕阳染红的街道，朝车站走去……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "哇啊……真是辛苦啦！没想到提早这么多就全做完了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "都是多亏了魔<r=BOSS></r>王过来帮忙呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我哪有那么厉害啊，枫姐不管做什么工作都驾轻就熟的，我都怀疑自己有没有帮上忙了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "说真的，实在是太厉害了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "毕竟我从小就是这么坚持过来的。大概已经习惯了吧~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "从小时候一直到现在……不会很辛苦吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "不会哦。我一点都不会！完全不辛苦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "为了照顾小禾和夏花，我从以前就做遍了各种工作。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "在旁人看来，也许会觉得我很辛苦……但是真的很神奇，我自己一点都不觉得难受。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "其实，小禾和夏花也会替我分担家务，再后来冬香也成为了我们的家人……虽然偶尔也会有些小矛盾，但是，所谓家人不就是这样吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "不一定要一直和和睦睦，也不一定事事都有回报。只要成为彼此的归宿就足够了~所以只要大家还愿意支撑着我，我就还可以继续努力下去！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "而且最重要的是，我最喜欢大家了。为了让家人过上好日子而努力——这就是我的幸福。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "秋风牵动着我的思绪，抬头看见泛白的砖墙旁映得火红的枫叶。然而道旁那份醒目的鲜艳，却远远比不上此刻她的笑容。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "“为了家人而努力就是幸福”——我似乎明白枫姐为什么会这么努力了。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "也正因如此，若彼此错失这份心意，实在太可惜了……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐……今天出门前，你有没有发现什么不太对劲的事情？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "什么意思？嗯……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "说起来，平时小禾都是一觉睡到中午，今天倒是起得很早啊。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "而且夏花的手指竟然受伤了，冬香也一直待在房间里偷偷摸摸的，不知道在做什么……而且我出门的时候，大家好像都没什么精神……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "我还以为是正好赶上换季身体不舒服，所以打算今晚给她们加几个菜，好好补充一下营养呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "全都是误会啦！枫姐，你不记得今天是什么日子了吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "咦？今天？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "今天可是枫姐的生日啊！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "我的……生日？等一下。也就是说，大家早上的表现那么反常，原来是因为……！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "大家本来是打算一大早就给枫姐一个惊喜的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "原来是这样……都怪我忘了个一干二净，让大家难过了，唉……我这个姐姐当得可真不称职。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "没关系的！现在还来得及。其实大家的心意和枫姐的心意都是一样的啊！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "枫姐时时刻刻都在想着大家，小禾、夏花和冬香也在挂念着枫姐啊。所以她们今天早上才会临时改变生日计划，把你送出门。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "都是为了不让枫姐为难，打算晚上重新为你庆祝——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "魔<r=BOSS></r>王！有话回家再说，我们现在就回去！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "没等我说完，枫姐就牵起我的手，飞奔过染上了火红色的街道，向协会之家奔去。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "回到协会之家，我们推开大门的瞬间——仿佛是为了迎接今天姗姗来迟的主角，美味佳肴和蛋糕的香气一下子便扑面而来——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "众人",
+   "text": "枫姐，生日快乐——！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "大家……今天早上对不起。真的真的，谢谢你们！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "今天是姐姐最幸福的一天哦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}
