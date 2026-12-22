@@ -1,0 +1,823 @@
+{
+ "heading": "# 侦探、助手与许愿星 上",
+ "info_title": "剧情档案信息",
+ "info": [
+  "- **所属角色**：小禾（圣夜）（角色编号 `166`）",
+  "- **解锁条件**：好感等级 1",
+  "- **剧情档案 ID**：`16601`",
+  "- **AVG 剧本**：`CG_166_01`"
+ ],
+ "recap": "第一案！\n孩子们的求助，\n找回意外走丢的小咪！",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "第一案！\n孩子们的求助，\n找回意外走丢的小咪！",
+  "episode": "第一话",
+  "title": "侦探、助手与许愿星 上"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "后天就要离开埃摩了。不过手头的事都办完了，今天就在城里散散步吧……嗯？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我怎么感觉天气不太妙啊。暴风雪什么的可千万别来……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "女孩的声音",
+   "text": "小禾姐姐！我找到脚印啦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯？“小禾”？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "哦——！干得不错嘛！大家放心，只要继续顺着脚印找，就一定能找到它的～！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "果然是她的声音。她和孩子们在干什么呢？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "咦？魔<r=BOSS></r>王！没想到会在这里遇见你，好巧哦～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "憧憬的女孩",
+   "text": "魔<r=BOSS></r>王？！难道说，这个人就是……！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没错！这位就是在《雪夜对决·梦幻舞台的嫌疑人X？》里，担任我助手的魔<r=BOSS></r>王哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "连这些孩子都看过那个吗……没想到她们会这么热情。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "几天前，我和小禾等人在埃摩的星塔剧场，出演了一场名为《雪夜对决·梦幻舞台的嫌疑人X？》的沉浸式推理秀。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "由于她在剧中精彩的表现，小禾以“雪夜侦探”的身份一跃成为话题人物，听说还在孩子们之间掀起了一股前所未有的“侦探热潮”。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "顺带一提，我在剧中饰演的角色是小禾侦探的助手。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": {
+    "cn_f": "助手姐姐，助手姐姐，来和我们一起找小咪吧！",
+    "cn_m": "助手哥哥，助手哥哥，来和我们一起找小咪吧！"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "找小咪……？哦，你们是在玩侦探过家家吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "才不是什么过家家呢！我们可是正在认真探案哦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "小咪是孤儿院里收养的小猫，孩子们说它昨天晚上离家出走了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "于是孩子们就成立了侦探团想要找回小咪，可是因为缺乏线索，几乎是刚刚起步就遇到了困难。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "所以，就轮到名侦探小禾闪亮登场了是吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没错！现在的我，可是家喻户晓的“雪夜侦探”哦。而且，侦探身边永远都需要一位优秀的助手嘛——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "有话直说。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "既然你是“雪夜侦探”的助手，那不如也来帮忙找小咪吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我就知道会变成这样。不过你这个名侦探当的，动不动就依赖助手，是不是有点不够专业啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "呜……可、可是可是，找东西就是人越多越容易找到啊。拜托了，魔<r=BOSS></r>王！为了守护孩子们的梦想，务必请你帮帮忙！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "本来今天是打算好好休息的，不过，既然是为了孩子们……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好吧。我也加入雪夜侦探团。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好耶！成员加一！事不宜迟，我们马上继续调查，出发！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾竟然主动提出去调查……呵呵，看来她是真的很喜欢侦探这个身份啊。",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "失落的男孩",
+   "text": "啊……前面的雪被铲掉了，脚印也消失了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "失落的女孩",
+   "text": "这下可怎么办啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "失落的男孩",
+   "text": "小咪……到底跑到哪里去了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "坏了，线索彻底断了，难怪他们会这么失落。该怎么安慰大家呢……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "喂——大家不要灰心！小咪就在这个广场里面哦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": "真的吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾，难道你找到新线索了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我绕着广场看了一圈，只看到有小咪走进来的脚印，可目前还没有它离开的脚印。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此。也就是说，它很可能进了广场之后，就躲在某个地方。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "答对啦！不愧是我这个名侦探的助手～这样一来，搜索范围一下子就缩小了对吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "可是，就算知道了在这个广场里。但能供小咪藏身的地方也还有很多，还有些地方人进不去，搜索难度并没有降低吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "既然如此……干脆让小咪自己出来怎么样？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "你是说把它引出来吗！这倒是个好办法。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哼哼~不愧是我。话说，大家知道小咪都喜欢什么吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "乖巧的女孩",
+   "text": "嗯~小咪喜欢叫声可爱的母猫。我总是能看见它追在人家后面……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小咪原来是这种猫咪吗？！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯嗯……叫声可爱的母猫啊……那这不就简单了~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾一边坏笑一边看向我！不知为何有种不祥的预感……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那么魔<r=BOSS></r>王，就请你来一声超级可爱的喵喵叫吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "果然把这事丢给我了！！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "为什么非要让我来啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "诶～？因为那样比较有趣，不对……我是觉得魔<r=BOSS></r>王很有这方面的才能啦。能力越大责任越大，是不是这个道理！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "什么能力越大责任越大啊！我看你就是为了看我的乐子吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "拜托了，我的好助手……！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "唔……孩子们的视线好热情……可是，要我一个人模仿猫叫，实在太羞耻了……既然这样——",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我有一个提议……我们都不知道小咪具体喜欢什么样的声音。为了提高成功率，要不大家一起模仿猫叫怎么样？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好像确实有点道理。那大家也要一起来吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": "好啊——！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "那就这么定了。我们就先请大名鼎鼎的雪夜侦探，给大家示范一下最可爱的叫声吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "可以呀～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "居然这么干脆就答应了？！小禾难道从来都不会害羞的吗……这么说好像确实没见过呢……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "魔<r=BOSS></r>王，你可要听仔细咯。我要开始啦。咳咳~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "喵～喵喵～呼噜喵～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "——可爱指数——\n一百分",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "唔，不愧是小禾……连我也招架不住了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嘿嘿～也没有那么厉害啦。不过，小咪好像没有出来呢——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我看啊，还是得魔<r=BOSS></r>王亲自出马！本侦探已经做好示范了，小助手怎么能不来露一手呢？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": "魔<r=BOSS></r>王！拜托你了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾已经示范过了，看来我是逃不掉了……事到如今，只有彻底舍弃羞耻心！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "深呼吸。吸……呼……我、我要开始了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "魔<r=BOSS></r>王，加油哟～你肯定可以比我更可爱的~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不要给我上压力！啊……咳咳。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "喵……喵呜……喵喵？呜喵……喵，喵喵～～～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "——可爱指数——\n一百分",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哦哦哦～！魔<r=BOSS></r>王的版本，比我想象中还要可爱嘛～！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "客套话就免了。怎么看都是小禾更可爱……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "什么什么？难道说～魔<r=BOSS></r>王更喜欢我的夹子音喵？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我才没这个意思啦！我只是想说——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？",
+   "text": "咪……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "大家安静！刚才的声音是……小咪吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": "魔<r=BOSS></r>王，你看！在树上！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "只见小猫从枝叶的影子间探出脸来，灵巧地从树上跳下，随后径直朝这边跑来，开始疯狂蹭我的腿。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "没想到真的成功了……难道我的猫叫真的有那么可爱吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "顺利找到小咪后，孩子们你一言我一语地向我们道谢，随后便一起回了孤儿院。广场上只剩下我和小禾。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不愧是魔<r=BOSS></r>王，我们两个又顺利解决了一起案件！哎呀，看来我这个名侦探果然看人很准嘛！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "又骄傲自大起来了……刚才我是真的很害羞啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "可是你最后还是帮上了我们的忙嘛～魔<r=BOSS></r>王这一点，我很喜欢哦，给你一百分！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "哼……你这张嘴也太会说话了吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嘿嘿～我也没想到会这么走运，能在路边偶遇魔<r=BOSS></r>王嘛～话说回来，魔<r=BOSS></r>王会在埃摩待到什么时候？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "预定后天一早就出发。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "咦咦咦？！那不是根本没剩多少时间一起玩了吗！再多待几天嘛～！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "那小禾你会待到什么时候？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "呃……好像，也是后天？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "那我多待几天不也没意义吗！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "如果魔<r=BOSS></r>王愿意多待几天，那我也可以考虑延后几天嘛……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯？你说什么？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没、没什么！那这样吧，今天接下来和明天！就陪我一起玩个痛快吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "说起来，其实我在找一台抓娃娃机，里面能抓到埃摩限定的夏洛克，可是一直找不到……这种时候，就要借助一下助手的力量~可不可以嘛？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "真是个不让人省心的名侦探啊。好吧。反正我之后也没有其他安排，就陪你去找吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好耶——！和魔<r=BOSS></r>王一起的话，一定能抓——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "慌张的男孩",
+   "text": "雪夜侦探！雪夜侦探——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "还没等小禾把话说完，就被远处跑来的少年那焦急的声音打断了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

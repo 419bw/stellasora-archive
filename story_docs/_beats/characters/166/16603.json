@@ -1,0 +1,849 @@
+{
+ "heading": "# 侦探、助手与许愿星 下",
+ "info_title": "剧情档案信息",
+ "info": [
+  "- **所属角色**：小禾（圣夜）（角色编号 `166`）",
+  "- **解锁条件**：好感等级 10",
+  "- **剧情档案 ID**：`16603`",
+  "- **AVG 剧本**：`CG_166_03`"
+ ],
+ "recap": "第三案？\n流星雨下，\n雪夜侦探许下的真正愿望……",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "第三案？\n流星雨下，\n雪夜侦探许下的真正愿望……",
+  "episode": "第三话",
+  "title": "侦探、助手与许愿星 下"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "唔……怎么感觉，好像有点痒痒的……？有人在摸我吗……？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "住手……呵呵，肚、肚子不行！怎么回事？这个梦的感觉也太真实了吧？",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "魔<r=BOSS></r>王、魔<r=BOSS></r>王……醒醒……呼。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "呀？！等、等等！耳朵就饶了我吧！不、不要再……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "啊，不行了……唔？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "我差点因为太痒而叫出声来，却被一只小手捂住了嘴。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "是、是谁……？！",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "迷迷糊糊的脑袋终于清醒了过来。我睁大眼睛看向那只手的主人——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "嘘……小点声，奶奶还睡着呢。",
+    "jp_f": "嘘……都说了不要大声说话啦。奶奶，会被吵醒的哦~？"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "你总算是醒了。嘿嘿，原来你的耳朵这么敏感～",
+    "jp_f": "话说回来，你总~算是醒了。魔王，你的耳朵可真敏感啊。"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "小禾？！你怎么……",
+      "jp_f": "小禾？！你怎么……"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "先别管那些啦！快看窗外，是不是很漂亮！暴风雪停了以后，突然就下起了流星雨~",
+    "jp_f": "比起我的事，快，看看窗户外面！暴风雪停了，流星雨好漂亮啊！"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "连实现愿望的流星都碰上了~我们运气还挺不错的嘛～",
+    "jp_f": "连实现愿望的流星都看到了，我们啊~运气还挺不错的嘛~"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "好漂亮啊……",
+      "jp_f": "好漂亮啊……"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "不对，你怎么会跑到这个房间里啊？",
+      "jp_f": "不对，你怎么会跑到这个房间里啊？"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "诶？因、因为……啊，因为隔壁有点冷，我就想着过来暖和一下……",
+    "jp_f": "诶？那、那个是，因为隔壁房间有点冷，我就是过来取取暖来着……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "你该不会是来恶作剧的吧？",
+      "jp_f": "你该不会是来恶作剧的吧？"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "才不是！你、你怎么这么不信任我啊？",
+    "jp_f": "都说不是啦！魔王，你怎么这么不信任我啊？"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "你摸着良心想想？",
+      "jp_f": "你摸着良心想想？"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "什么嘛！我真没想恶作剧……顶多就是……就、就是为了叫醒你，在你耳边轻~轻吹了口气……而已。",
+    "jp_f": "什么嘛~！都说了真的什么都没有嘛！就是为了叫醒你，稍~微在你的耳边吹了口气而已……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "你果然是来恶作剧的",
+      "jp_f": "你果然是来恶作剧的"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "这不能算啦！虽然……看你睡得毫无防备，我是有那么一点点想做这样那样的事……但我都忍住了好不好！",
+    "jp_f": "都说了这次没干啦！虽然……看到你毫无防备的睡脸，我是有些想做这样那样的事情……但是，我都好好忍住了！"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "那你说，为什么我的肚子上凉飕飕的？",
+      "jp_f": "那你说，为什么我的肚子上凉飕飕的？"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "等、等一下！不能碰那里！啊……我就是不想有什么奇怪的误会，才不打算说的。",
+    "jp_f": "等、等一下！不能碰那里！啊……我就是不想有什么奇怪的误会，才不打算说的。"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "好啦，我也不是什么都没做……我刚刚给你涂了点药。",
+    "jp_f": "说什么都没做是骗你的。刚才，只给你涂了药而已。"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "涂药？",
+      "jp_f": "涂药？"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "你救我的时候不是受伤了吗？睡前没来得及看……",
+    "jp_f": "你在救我的时候，不是受伤了吗？我想着睡前都没能看上一眼……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "所以我就偷偷钻进来想检查下，结果……你这儿都青了这么大一块。",
+    "jp_f": "所以就偷偷钻进来想检查下，结果已经变成这么严重的一块淤青了。"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "我还怕借宿在这里，要是没有药该怎么办。还好奶奶这儿有……",
+    "jp_f": "借宿在这里，我还想着要是没有药就糟了，还好奶奶这儿有……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "难道，刚刚的触感是……",
+      "jp_f": "难道，刚刚的触感是……"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "原来是这样……谢谢你",
+      "jp_f": "原来是这样……谢谢你"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "唉——好伤心啊，我那~么关心你的身体，却被你怀疑……呜呜。",
+    "jp_f": "啊——啊——被魔王怀疑，好伤心啊——难得我这么关心魔王——？"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     {
+      "cn_f": "抱歉，是我误会了你",
+      "jp_f": "抱歉，是我误会了你"
+     },
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "知道错就好~噗——逗你的啦。还有……我……",
+    "jp_f": "开~玩笑的啦，你知道就好。然后……那个……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "谢谢你……救了我……你那时候，还是稍微有那么一点点帅的啦……",
+    "jp_f": "你救了我，谢谢……你。那个时候的魔王呢，还是有那么点帅的哦。"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "流星雨，看完了呢……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "是啊……小禾，谢谢你叫醒我。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "没有你的话，我就看不到这么美的景色了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哼哼～你可以再多夸夸我哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不愧是小禾！天下第一的名侦探！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "喂～……我是让你夸我，但这个夸法也太敷衍了吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "哈哈，雪夜侦探大人的要求可真多啊。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊，你居然敢这么说～？那我可要提一点更任性的要求了哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "那我就先听听看吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "以后不要再那么乱来了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "咦？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "你救我的时候，我其实是有点害怕的。要是我们一起掉下去该怎么办……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "看到你那片淤青的时候，我也吓了一跳。如果魔<r=BOSS></r>王出了什么事，枫姐、冬香和夏花都会担心你的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我也会……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "所以，你想要耍帅是没问题啦……但也要好好珍惜自己哦。你要是因为我受伤，我会很难过的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，我明白了。我保证。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那就说好了哦？任何谎言都骗不过雪夜侦探的眼睛。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我知道。来，我们拉钩约定。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯，这还差不多！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好了，流星雨也看完了，该睡回笼觉了。那么，晚安～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "…………",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "等一下。你是不是忘了什么？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯？什么？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "这里是我的床。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "唉～那又有什么关系嘛。一起睡比较暖和啊。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "白天我都给你取暖了，借我睡半张床也可以吧～？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好好好，那就一起睡吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "太好啦！魔<r=BOSS></r>王，晚安～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "对了，婆婆不是说看到流星之后，要把愿望写在纸上吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊啊啊啊啊啊啊！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我完全忘了！我去拿纸和笔！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "在我回来之前不许睡哦。魔<r=BOSS></r>王也要写愿望！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "放心。我会打起精神等你回来的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "小禾慌慌张张地跑回来后，我们在她带来的纸上写上了对着流星许下的愿望。等写完的时候，夜已经很深了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "第二天早上，我们把写着愿望的纸贴到许愿墙上，随后离开山间小屋，将罗文婆婆送回了家。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "婆婆邀请我们一起吃早饭，但考虑到我们能在埃摩停留的时间有限，还有其他更要紧的事。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "魔<r=BOSS></r>王！我想去抓娃娃！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "昨天睡得那么晚，真亏你还这么有精神。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "因为魔<r=BOSS></r>王很暖和，小禾昨天的睡眠质量很好哦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "说起来，小禾许了什么愿？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哼哼～你猜猜看啊。你可是雪夜侦探的助手嘛。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "名侦探脑子里在想什么，我这个小助手可猜不透。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "真拿你没办法。那这次就破例告诉你吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "当然是——“一定能抓到埃摩限定夏洛克”啦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "真巧。我也写了完全一样的愿望。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "诶，真的吗？！那愿望的灵验程度就是两倍了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "呵呵，这下真是叫人期待啊~等着我哦，新的朋友来喽！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "少女踢起地上的积雪，充满活力地向前跑去。洒落而下的温暖晨光，将她天真烂漫的笑容照得闪闪发亮。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "然而，没有任何人知道。她其实撒了一个小小的“谎”。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "阳光照亮了少女留在许愿墙上的心愿。那上面写着的愿望是——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "希望下次见面的时候，魔<r=BOSS></r>王也能健健康康的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "还有……下次再见时，我们能一起玩得久一点、再久一点……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

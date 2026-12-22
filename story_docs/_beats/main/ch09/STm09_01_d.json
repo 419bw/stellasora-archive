@@ -3165,7 +3165,7 @@
    "k": "condition_branch",
    "group": "unlock:t_1",
    "labels": [
-    "若已阅读《终局 妈妈》"
+    "若条件始终成立"
    ]
   },
   {

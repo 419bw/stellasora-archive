@@ -219,7 +219,7 @@
   {
    "k": "talk",
    "speaker": "旁白",
-   "text": "趁星雁开始打瞌睡，翡冷翠又不在，我偷偷给鸢尾发了条“求救信息”。",
+   "text": "趁星雁开始打瞌睡，翡冷翠又不在，我偷偷给鸢尾发了条\"求救信息\"。",
    "thought": false,
    "sticker": false,
    "channel": "talk"
@@ -275,7 +275,7 @@
   {
    "k": "talk",
    "speaker": "魔王",
-   "text": "好，下一步计划是假装不小心按到免提，让翡冷翠以为有什么亟待解决的“紧急情况”。",
+   "text": "好，下一步计划是假装不小心按到免提，让翡冷翠以为有什么亟待解决的\"紧急情况\"。",
    "thought": true,
    "sticker": false,
    "channel": "talk"
@@ -300,7 +300,7 @@
    "k": "talk",
    "speaker": "魔王",
    "text": "小禾？！怎么这么晚了还来联系我？！不对——她的声音怎么这么低落？难道出事了？",
-   "thought": true,
+   "thought": false,
    "sticker": false,
    "channel": "talk"
   },
@@ -411,7 +411,7 @@
   {
    "k": "talk",
    "speaker": "翡冷翠",
-   "text": "所以我的回答是——“快点办完事，尽早回来。”",
+   "text": "所以我的回答是——\"快点办完事，尽早回来\"。",
    "thought": false,
    "sticker": false,
    "channel": "talk"
@@ -553,7 +553,7 @@
   {
    "k": "talk",
    "speaker": "冬香",
-   "text": "对不起，师父……我是不是打扰到您工作了？",
+   "text": "对不起，师父……我是不是打扰到您工作了。",
    "thought": false,
    "sticker": false,
    "channel": "talk"
@@ -713,7 +713,7 @@
   {
    "k": "talk",
    "speaker": "魔王",
-   "text": "“请不要担心，我去一趟甜酿村”……？",
+   "text": "\"请不要担心，我去一趟甜酿村\"……？",
    "thought": false,
    "sticker": false,
    "channel": "talk"
@@ -881,7 +881,7 @@
   {
    "k": "talk",
    "speaker": "魔王",
-   "text": "“就这样？”，既然这么自信，那当然做得到对吧？",
+   "text": "\"就这样？\"，既然这么自信，那当然做得到对吧？",
    "thought": false,
    "sticker": false,
    "channel": "talk"

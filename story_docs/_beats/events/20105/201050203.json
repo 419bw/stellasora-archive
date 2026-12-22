@@ -1,0 +1,1012 @@
+{
+ "heading": "# 02 欢迎来到星塔剧场",
+ "info_title": "关卡信息",
+ "info": [
+  "- **所属活动**：雪夜对决 · 梦幻舞台的嫌疑人X（活动编号 20105）",
+  "- **关卡 ID**：`201050203`",
+  "- **AVG 剧本**：`STev_15_02`",
+  "- **关卡描述**：埃摩首届星塔剧场真人秀，正式开幕！"
+ ],
+ "recap": "战斗中小禾识破星骸是幻象，并指出台上的青叶只是昏迷，剧场上空响起掌声，绯瞳传讯三魔女之一的艾瑞雅降临舞台，向到场众人宣布了本场游戏的规则。",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "战斗中小禾识破星骸是幻象，并指出台上的青叶只是昏迷，剧场上空响起掌声，绯瞳传讯三魔女之一的艾瑞雅降临舞台，向到场众人宣布了本场游戏的规则。",
+  "episode": "第二话",
+  "title": "欢迎来到星塔剧场"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "星塔剧场——三魔女对调律后的星塔进行改造，打造而成的幻象空间。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "本来，这是只在弗拉维奥才有的奇妙体验。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "但如今，埃摩的人们也能通过手机中的“魔镜”魔法，一同目睹这奇异的幻象空间。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "然而，对于身处那片空间的人而言，这触手可及的幻象，就如同映在肥皂泡表面的虚影。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "一旦发现其中端倪，只需轻轻伸出手指，便可……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "等等……这些星骸，是不是有点怪怪的？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "嗯。感觉比平时遭遇的星骸弱多了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "砍上去完全没有手感。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哼——那就来做个小实验吧～夏花，你等下可别插手哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "小禾，你想做什么……等等，你法杖拿反了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "面对冲过来的星骸，小禾将法杖的杖头对准了它。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我是故意的啦～夏花你就等着看吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "法杖只是轻轻碰到星骸，它便“砰”地一声，散成了无数光粒。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "果然。一碰就碎了。这些星骸，简直就像是幻象一样。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "也就是说，全都是假的吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯。既然星塔剧场能制造幻象，那这些星骸肯定也是其中的一部分。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "喂——魔<r=BOSS></r>王，爱歌，危机解除啦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "小禾话音刚落，周围的空间再次摇晃起来，很快又变回了刚才的剧场。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好啦。现在就能去确认青叶的情况了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "嗯！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "还有呼吸……看来只是昏过去了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "太好了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "投影出来的星骸幻象，还有“假死”的偶像……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "怎么看都像是节目组在整蛊我们……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "……真是莫名其妙。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我倒是能理解这种节目的乐趣啦……不过轮到自己被整那就有点不爽了～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好了好了。反正都已经被小禾看穿了。\n而且青叶也没什么——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "话还没说完，青叶的身体便被耀眼的光芒包围，转眼间便消失了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "青叶选手——淘汰",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "比起诸位“惊慌失措”的模样……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "我更期待看到的，是诸位“看破幻象”的瞬间。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "舞台上，一名容貌如人偶般精致的银发少女凭空浮现。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "她是……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "艾、艾瑞雅女士？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "艾瑞雅……绯瞳传讯的执行官吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "艾瑞雅稍作回应，轻轻地点了点头，随后将视线转向小禾。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "看来你果然就是“雪夜侦探”的最佳人选。 小禾小姐，你刚才的表现我会给你打一百分。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "什么？侦探？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "哦，顺便一提，杀害青叶小姐的凶手——就混在各位之中。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "既然如此，自然需要一个侦探来找出凶手，不是吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "我们之中，有人是凶手？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "艾瑞雅并没有立刻回答我们的疑问。\n只是拎起裙摆，朝留影机行了一礼……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "以上，就是本次节目的“设定”。\n各位嘉宾，以及弗拉维奥与埃摩的各位观众——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "欢迎来到星塔剧场。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "弗拉维奥的魔女",
+   "text": "准备好了吗，艾瑞雅大人的新节目就要开始了～！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "得意的弗拉维奥市民",
+   "text": "嘻嘻。听说这次是在埃摩拍摄的呢。那里的土包子真的会用魔镜吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "困惑的埃摩市民",
+   "text": "那个……要怎么用手机里的“魔镜”看直播啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "热心的埃摩市民",
+   "text": "你看，“心链”的旁边不是有个镜子的图标吗？点进去往下滑，找到“直播”就是了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "困惑的埃摩市民",
+   "text": "哦哦，真的有在播！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "困惑的埃摩市民",
+   "text": "星塔里面，原来长这个样子啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "惊讶的弗拉维奥市民",
+   "text": "真的假的，青叶还没开始就被淘汰了？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "淡定的弗拉维奥市民",
+   "text": "说不定之后还会复活呢，总之先继续看吧。马上就要开始介绍这回的嘉宾了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "在正式介绍本次节目的设定之前，先请各位向埃摩与弗拉维奥的观众们打个招呼吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这是什么？！会飞的留影机？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "就是用这个把塔里的画面传送到外面去的吗……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "一号选手和二号选手，是花令旅团的明星旅人——小禾小姐与夏花小姐。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "三号选手，是来自我们弗拉维奥的魔法少女，爱歌小姐。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "第四位，是来自万送屋的信使，苍兰小姐。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "苍兰小姐，到你了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "嗯，我知道了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "您是否早已受够了寄出的信件迟迟没有消息，又是否受够了包裹半路不知所踪？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "如果是的，那么不妨交给万送屋吧——无论是信件、包裹、还是您想送的任何东西，纵使跨越千山万水，我们都会为您准时送达。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "如有需要，请前往贝林——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "广告时间结束。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "多娜",
+   "text": "啊——明明只差最后一句了！就不能让她说完嘛！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "最后一位嘉宾，也是本次真人秀最重量级嘉宾——诺瓦最负盛名的魔<r=BOSS></r>王！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "话说，留影机是不是靠得太近了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "如果不靠近点，就拍不清您那张一百分可爱的脸蛋了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "好了。登场嘉宾介绍就到这里。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "接下来，我将说明本次节目的设定与规则。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "总算要进入正题了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "本次邀请各位参加的节目，是一档模拟探案的推理类真人秀。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "各位将要分别扮演被卷入凶杀案的侦探，凶手……以及恰好在场的目击者。\n请在星塔剧场中，享受这充满了不可思议的惊险一夜吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "这一夜——也就是第一回合，已经在各位踏入星塔，吸入那股烟雾的瞬间拉开了帷幕。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "那阵粉色的雾吗……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "没错，那是产自弗拉维奥的催眠香薰。使用的是货真价实的香料，并非魔法哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此，难怪即便我是“魔力绝缘体质”也照样会中招。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "之后我们会定时释放这种香薰——香薰效果持续期间为“休眠时间”，效果消失期间则为“清醒时间”。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "两段时间长度相同，合在一起为一回合。整场节目共进行四回合。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "不过……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "扮演凶手的人身上带着具有解毒效果的香囊，能够完全抵消香薰的催眠效果——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "在各位沉睡期间，凶手通过身体或魔法触碰其他参赛者，便可以直接淘汰对方。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "说完，夏花、苍兰与爱歌的视线飞快地扫过彼此，似乎是想要确认其他人的身份。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "不过，如果一回合内就淘汰所有人，那就太无趣了。\n所以每一回合只能犯案一次。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那侦探呢？侦探就没有什么优势吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "问得好，本次的侦探小禾小姐，你将获得魔<r=BOSS></r>王担任你的助手。\n以及，请收下这个。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这是……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "这同样是能够抑制催眠香薰的香囊。不过效果要比凶手的弱，只能让你比普通人稍早一点醒来。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "诶——！那我岂不是永远比凶手慢半拍嘛。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "要是那么简单就抓住凶手，观众可就不爱看了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "另外，凶手无法淘汰侦探，但助手并不受保护。\n说到底，助手和其他普通人一样，没有任何特殊能力。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "但是，助手也是明牌的“好人”对吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "没错。助手是侦探唯一能够信任的人。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "既然这样……魔<r=BOSS></r>王可一定要保护好自己哦，我也会加油的！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "放心，我会努力活到最后的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "普通人和助手的目标，是活到最后。而侦探与凶手的胜利条件，则非常简单。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "当凶手已经淘汰了两人，且回合结束时，如果侦探还没有找出凶手，即为凶手获胜。如果在此之前找出凶手，就是侦探获胜。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "那个……我有一个问题——青叶前辈为什么刚开始就被淘汰了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "好问题，值得我给你一个满分呢。\n不过，我只能这么回答——因为青叶的运气稍微有点差了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "本次节目的主题是“解开凶杀案的谜团”，所以必须有一个人成为最初的“死者”。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "什么意思……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "进入星塔时，各位分别被随机传送到了不同的房间。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "其中只有一个房间的香薰浓度较低，所以这个房间里的人会比其他人稍早一点醒来。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "果然，青叶是先醒过来了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "之后发生了什么，就请侦探和她的助手来调查吧。总之，很遗憾，受邀参加本次真人秀的大明星青叶已经被淘汰了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "艾瑞雅既没有肯定，也没有否定我们的说法。她只是闭上眼睛，微微一笑。那笑容的背后似乎还藏着什么。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "唉……难得有机会和前辈同台出演……结果她第一个就被淘汰了，真是让人太丧气了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "？？？",
+   "text": "开场就出局……看来今晚青叶有点不走运呢~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "是啊——咦，青叶前辈？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "在众人惊讶的目光中，本应是“死者”的青叶再次出现在舞台上。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "大家好呀，我是青叶~虽然有点可惜，但能在后台看大家推理好像也挺有意思的，青叶倒也没什么意见。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "考虑到青叶的人气，我们决定让她以解说员的身份“复活”。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "果然还是优先保证收视率啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "收视率自然是很重要啦……不过呢，既然还有那么多粉丝在等青叶出场，青叶当然要全力回应大家的期待啦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "总之，这是综合各种情况后的决定，还望大家理解。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我倒是不介意啦~只是稍微吐槽两句而已。反正只要不妨碍我赢得最后的奖励就行。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "说起来，小禾想要的奖励是什么来着？不过，就算问了，她应该也不会老实告诉我吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……算了。只要侦探获胜，到时候自然会知道。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "看来各位都没有异议，那就再好不过了……那么，规则说明完毕，剩下的时间就交给各位选手吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "随着一声清脆的响指，艾瑞雅与青叶的身影再次从舞台上消失，只剩下四处回荡的声音。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "在下一次释放香薰之前，请各位珍惜剩下的时间吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "青叶也会在后台为大家加油。为了正在观看节目的观众们，大家也要加油哦——！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "我宣布。埃摩首届星塔剧场真人秀，《雪夜对决·梦幻舞台的嫌疑人X？》——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "正式开幕",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

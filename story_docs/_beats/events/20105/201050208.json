@@ -1,0 +1,945 @@
+{
+ "heading": "# 05 罪证显现",
+ "info_title": "关卡信息",
+ "info": [
+  "- **所属活动**：雪夜对决 · 梦幻舞台的嫌疑人X（活动编号 20105）",
+  "- **关卡 ID**：`201050208`",
+  "- **AVG 剧本**：`STev_15_05`",
+  "- **关卡描述**：无心之举，让凶手的足迹显现……"
+ ],
+ "recap": "通过串联现场收集到的几处关键线索，你与小禾很快还原出了青叶与凶手的行动轨迹，却依旧无法锁定的凶手的身份。就在这时，你的无心之举，让一枚关键的脚印成功显现了出来……",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "通过串联现场收集到的几处关键线索，你与小禾很快还原出了青叶与凶手的行动轨迹，却依旧无法锁定的凶手的身份。就在这时，你的无心之举，让一枚关键的脚印成功显现了出来……",
+  "episode": "第五话",
+  "title": "罪证显现"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "时间紧迫，搜证环节就到此为止吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯，应该也差不多了。线索已经收集了不少。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "而且，其中有一个线索反复出现了好几次——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     "是那个银色的亮粉吧",
+     "",
+     ""
+    ],
+    [
+     "夏洛克？",
+     "",
+     ""
+    ],
+    [
+     "答案是“会飞的留影机”",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "branch_open",
+   "option": "是那个银色的亮粉吧"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没错没错！就是这个！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不愧是名侦探的助手！魔<r=BOSS></r>王还真是可靠呢～。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "branch_open",
+   "option": "夏洛克？"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯嗯~到处都是可爱的夏洛克呢——才怪！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "真是的，我还以为魔<r=BOSS></r>王会和我想到一块去呢。我想说的是那个银色的亮粉啦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "branch_open",
+   "option": "答案是“会飞的留影机”"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "确实到处都有啦……但那只是在拍摄我们的一举一动吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我想说的是那个银色的亮粉。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "merge",
+   "count": 3,
+   "forks": 1,
+   "silent": []
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "准确来说，是沾着亮粉的脚印——其中有青叶留下的脚印，只要顺着继续追踪，就能还原她的行动路线。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "从各个现场的痕迹来看，青叶醒来后，先是离开了这间休息室。然后和我们一样，朝舞台的方向走去……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嗯，她径直去了舞台的西北角呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "难道说，是看到了什么东西吗……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "就是我们刚才调查过的——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "generic",
+   "prompt": "",
+   "options": [
+    [
+     "架子鼓",
+     "",
+     ""
+    ],
+    [
+     "夏洛克玩偶",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "branch_open",
+   "option": "架子鼓"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "她是偶像。打算在节目开始前检查音乐设备也不奇怪。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这么说倒也没错……可是舞台上也有其他乐器，她为什么偏偏要选架子鼓？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "架子鼓……或许存在某种特殊之处……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "难道是夏洛克玩偶吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "对，就是它了！乐器旁边有个玩偶本来就很奇怪，而且这个夏洛克还会发声……我猜，青叶应该是被它发出的声音给吸引过去了吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "branch_open",
+   "option": "夏洛克玩偶"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "按照小禾的思路继续倒推时间线的话——青叶醒来时，那个玩偶很可能就在发出声音了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "刚恢复意识、一头雾水的青叶，听到可疑声响后便起身前去确认。这样确实说得通。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "merge",
+   "count": 2,
+   "forks": 1,
+   "silent": []
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "真不愧是我的助手。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那个玩偶是凶手设下的陷阱。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "舞台上非常开阔。如果凶手打算从远处发动袭击的话，的确要比在休息室动手方便。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "所以，埋伏在观众席的凶手先按响了玩偶，将青叶吸引出来，然后又将发声玩偶丢向架子鼓——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "青叶被声音引到架子鼓旁边，发现玩偶，正要捡起来的时候……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "就在这时，埋伏在观众席东南角的凶手，趁机发动了魔法！这和我们在观众席发现的魔力残余就对上了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "而且，发现魔力残余的地方，也没有发现任何沾着亮粉的脚印。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "这又恰恰印证了我们之前的猜测——凶手是在“杀害”了青叶之后才返回休息室的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不过啊……光是这样的话，还有说不通的地方。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "如果凶手是从青叶背后发射魔法，青叶应该会面朝下倒下才对吧？可是青叶是仰面倒下的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "而且，青叶的脚印里也有转身的痕迹。这里似乎有点奇怪啊。嗯……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "确实很奇怪。青叶当时已经发现凶手了吗？这样想是最自然的，可她为什么会发现？是凶手主动暴露的，还是说——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊！我知道了！是那个“镜子”！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "镜子？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "就是魔<r=BOSS></r>王说的，像手机屏幕一样的神器。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "青叶一定是透过“镜子”看到了凶手的身影。但是等她转过身来已经为时已晚，对方的魔法直接正面击中了她。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……原来如此。很精彩的推理，小禾！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哼哼，这样一来青叶和凶手的行动路线，就都被我们推出来了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不过，现在高兴还太早……现场除了微弱的魔力残余之外，凶手没有留下其他任何痕迹。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "唔……确实，光知道行动路线，还没法确定谁是凶手。要是凶手多少留下点脚印就好了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "哎呀呀，我们的小侦探似乎陷入了僵局呢。不过老实说，她急得唔唔叫的样子，真是又可怜又可爱呀~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "屏幕前的大家，如果有思路的话，也欢迎在直播间留言，一起帮帮——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "帮——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "帮——                                             帮——\n帮——                                  帮——\n帮——                                      帮—— \n帮——\n帮——\n帮——                                          帮——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "咦？抱歉抱歉。演播厅这边的信号传输似乎出了点问题~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "那么，我们还是把画面切回现场吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "现在最有可能留下凶手痕迹的地方，就是脚下的短绒地毯了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "眼下也没有别的线索，就只能更仔细地找一遍了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "糟糕，扬起的亮粉飘进鼻子里了……好痒……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "啊——啊——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "魔、魔<r=BOSS></r>王？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "阿嚏！！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哇啊？！好响亮的喷嚏，吓我一大跳。你没事吧……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，没事。只是扬起来的亮粉进了鼻子。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "不过这一喷嚏下去，更多亮粉被吹飞了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯？地板上的亮粉都被我的喷嚏吹飞了，剩下的是——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这是……脚印！！地毯上，浮现出了亮晶晶的脚印！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "短绒地毯即使被踩到，绒毛也会很快恢复原状，所以不会留下脚印……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "但是，撒在上面的亮粉不一样。被踩过的亮粉会陷进绒毛深处，留下痕迹。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "也就是说，只要把表面的亮粉吹走，脚印就会显现出来！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "没错。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "嘿嘿，我想到了一个办法~只要我们多扇扇风，说不定就能找到凶手的脚印了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好主意。先用手扇扇看吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……不行。完全没效果。风力太弱了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那我用外套扇扇看！交给我吧～。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "停停停——这下风力又太大了，连陷进去的亮粉都被扬起来了。咳咳咳……那里刚刚本来还有一枚脚印来着的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "唔……那还是魔<r=BOSS></r>王来扇吧，风力既不能太大也不能太小。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯，小禾在旁边帮我盯着地上的脚印就好。要开始咯——我扇……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "太弱太弱，再用点力……啊，等一下！这次又太用力了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "可恶……又把脚印弄没了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "看来必须要像刚才那个喷嚏一样，风力刚刚好才行。也就是说，魔<r=BOSS></r>王，再打一次喷嚏！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "抱歉，大概是鼻子已经适应了，现在一个都打不出来了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "诶，真麻烦~那就交给小禾吧——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我挠~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小、小禾，住手，呜、唔～～啊～～～～……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我挠，我挠，我挠挠~~~♪",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "阿嚏！阿嚏！阿嚏！阿嚏！阿嚏！阿嚏！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哦哦，第三次喷嚏的强度刚刚好！！好——记住这个感觉！接下来就用那个强度扇风！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "休息室里的喷嚏声此起彼伏啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "魔<r=BOSS></r>王和小禾，似乎玩得很开心呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": {
+    "cn_f": "咦？她们在玩游戏吗？！",
+    "cn_m": "咦？他们在玩游戏吗？！"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": {
+    "cn_f": "真是的，她们两个到底在干嘛啊。剩下的时间明明已经不多了……",
+    "cn_m": "真是的，他们两个到底在干嘛啊。剩下的时间明明已经不多了……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "魔<r=BOSS></r>王，快过来！可疑的脚印浮现出来了！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "门口发现的这几枚脚印都是冲着休息室外的……但只有这一枚，方向是反的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "应该是凶手留下的脚印。可惜看不清鞋底的花纹，没法确定具体是哪双鞋留下的……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不过轮廓和尺寸很清楚，只要和大家的鞋对比，应该就能缩小嫌疑人的范围！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "是啊，马上把大家叫来吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "小禾，有找到什么有力的线索吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "咦？这间休息室……怎么突然变得闪闪发亮了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊、啊哈哈哈～是错觉，错觉啦，嗯。爱歌的错觉～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾那家伙，正在偷偷确认爱歌的鞋码……不过看她的表情，似乎不对。爱歌的嫌疑应该已经可以排除了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "然后是，夏花和苍兰……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "糟了，她们两个的鞋码几乎一样！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "好像感觉到了魔<r=BOSS></r>王的视线……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "有什么在意的事吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "没、没有，没什么……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "好险好险。差点就露馅了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "叮咚嗙砰~ 各位请注意~搜证时间只剩最后三分钟了哦！请抓紧时间，请抓紧时间！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "时间到了。得先找个地方藏身才行……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "等一下！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "怎、怎么办。现在如果不下结论，又有人会……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哼，就算分辨不出来脚印尺寸，也难不倒名侦探小禾！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "而且，这枚脚印透露出的信息，可不只是尺寸而已。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "如果没有确凿的把握，还是别随便打草惊蛇了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "还是再观察一个回合吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

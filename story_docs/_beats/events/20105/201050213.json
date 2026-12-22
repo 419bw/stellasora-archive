@@ -1,0 +1,1005 @@
+{
+ "heading": "# 08 玩偶服之下的秘密",
+ "info_title": "关卡信息",
+ "info": [
+  "- **所属活动**：雪夜对决 · 梦幻舞台的嫌疑人X（活动编号 20105）",
+  "- **关卡 ID**：`201050213`",
+  "- **AVG 剧本**：`STev_15_08`",
+  "- **关卡描述**：夏洛克vs夏洛克！"
+ ],
+ "recap": "你们商量后，决定让小禾假扮成你的样子作为诱饵做局，让凶手触碰到身为“侦探”的小禾，从而触发“影藏规则”后无法再对其他人下手，计划进展得很顺利，但是就在即将解开凶手身份时，意外再次发生……",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "你们商量后，决定让小禾假扮成你的样子作为诱饵做局，让凶手触碰到身为“侦探”的小禾，从而触发“影藏规则”后无法再对其他人下手，计划进展得很顺利，但是就在即将解开凶手身份时，意外再次发生……",
+  "episode": "第八话",
+  "title": "玩偶服之下的秘密"
+ },
+ "appendix": null,
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "能当场抓住凶手的陷阱啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "休息室里有很多舞台道具，说不定能派上用场！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "我觉得思路没有问题。但是仅凭这些道具，应该奈何不了夏花和苍兰这种高手吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不会吧……唔，说不定还真是这样。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "所以尽量还是要避免和凶手硬碰硬……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "……那就用“规则”，把凶手逼到绝境怎么样？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "不过，如果一回合内就淘汰所有人，那就太无趣了。\n所以每一回合只能犯案一次。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "艾瑞雅不是说过嘛，凶手每回合只能犯案一次，能下手的目标每次也就只有一人。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "也就是说，只要让那一次机会白白浪费掉，这一回合剩下的时间就不用怕了对吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "就是这样～至于要怎么让那唯一的一次机会浪费掉……魔<r=BOSS></r>王已经明白了吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……嗯。看来只能再用一次“那招”了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好啦好啦，别磨蹭了，抓紧时间开始布置吧～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "对了，在那之前还得把这些留影机挡住……嘿咻！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "哎呀呀，画面突然变黑了。看来侦探和助手，有什么连观众们都想瞒着的秘密呢——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "遮住留影机……不会违反规则吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "原则上，妨碍拍摄是决不允许的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "不过，人人都有“越是藏起来的东西就越想看”的心理。单从能勾起观众好奇心这点来说，这招也不算差。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "确实，评论区真的热闹起来了哦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": {
+    "cn_f": "有人说她们是打算在地毯下挖个大坑，还有人说小禾会用魔法召唤出一支夏洛克大军……",
+    "cn_m": "有人说他们是打算在地毯下挖个大坑，还有人说小禾会用魔法召唤出一支夏洛克大军……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "啊哈哈。大家的点子都很天马行空呢。不过看过了小禾目前为止的表现，感觉她真这么干了也不奇怪呢——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": {
+    "cn_f": "那么艾瑞雅女士，她们遮住留影机的行为……",
+    "cn_m": "那么艾瑞雅女士，他们遮住留影机的行为……"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "睁只眼闭只眼吧，我可不想扫了大家的兴。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "不愧是艾瑞雅女士！真是开明♪\n那么接下来就请大家继续踊跃留言吧！青叶会一条一条认真读的~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "我、我也会认真读的！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "好，读评论环节到此结束，差不多该释放催眠香薰了。让我们把镜头拉回休息室吧~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "……啊，差点忘了，留影机已经被遮住了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "为了节目能够顺利进行，我们再派一台留影机进去看看吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "呃……休息室里好像没什么变化？既没有大坑，也没有夏洛克大军……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "魔<r=BOSS></r>王……趴在桌上睡着了呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "等等，小爱歌。你不觉得少了点什么吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "少了什么……啊！小禾不见了？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "接下来，让我们换个视角，跟随门口的“凶手”一同前进吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "哎？凶手已经摸到休息室门口了吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "依旧是穿着夏洛克的玩偶服呢~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "神秘的凶手悄悄推开了一道门缝……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "不过，她并没有急着进去，而是——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "哇啊！门口弹出来了一张网！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "是捕网陷阱！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "好聪明……居然知道先拿玩偶试探……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "危险排除，凶手径直走进去了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "哇，衣服堆里射出了玩具弩箭！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "可惜，全被肥嘟嘟的夏洛克玩偶服挡住了。凶手还在向着魔<r=BOSS></r>王不断靠近！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "这次迎面飞来了红色亮粉？！啊，窥视孔从里到外都被蒙住了！这下总该停下来了吧？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "……并没有。她从玩偶服里抽出手，把里外的亮粉都擦掉了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "完蛋了，这些陷阱，好像根本不起作用。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "她已经突破重重阻碍来到魔<r=BOSS></r>王身后了……啊，翅膀抬起来了，她是要——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "停、停下来了？怎么回事？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "等等！更衣室的帘子后面弹出了第二张网？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "哦哦！她连头都没回，就反手把网打掉了？！难道她背后长眼睛了吗……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "……应该是梳妆镜。魔<r=BOSS></r>王面前的梳妆镜，把一切都映出来了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "真是可惜。明明注意到了舞台上的镜子这条线索，设置陷阱时却疏忽了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "哎呀……这样看来，凶手应该已经胜券在握了吧……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "确认再也没有人能阻止自己之后，凶手朝着熟睡之人的肩头，缓缓伸出了翅膀。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "（……对不起了。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "触碰到魔<r=BOSS></r>王肩头的瞬间，她长长地呼了一口气。虽然只是在拍戏，但淘汰他人这种事——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "咦？为什么没有出现花瓣……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王？",
+   "text": "哼哼～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "（怎么会，魔<r=BOSS></r>王怎么会提前醒过来？！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王？",
+   "text": "你心里一定在想，魔<r=BOSS></r>王为什么会提前醒过来？！然后下一句话是——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王？＆凶手夏洛克",
+   "text": "为什么魔<r=BOSS></r>王还活着？！（为什么魔<r=BOSS></r>王还活着？！）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我的推理如何啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "…………",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王？",
+   "text": "不说话了，好像说中了呢～那我就告诉你真相吧～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "锵锵～其实我压根就不是魔<r=BOSS></r>王哦～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "第一次交手的时候，你有好几次机会能打中我。可你最后都收手了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "一开始，我还以为你是手下留情，或者穿着玩偶服不方便……不过后来我注意到了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "你每回合只能出手一次，对吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "为了不浪费这唯一一次机会，你才故意避开了绝对不会被淘汰的我！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "但很可惜，这次没有避开呢~你把我当成了魔<r=BOSS></r>王，直接就动手了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "然后，你是不是觉得，第二次飞来的那张网就是最后的陷阱，自己从镜子里看得一清二楚啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "但那面镜子是我故意留给你的哦～为的就是让你在最后的最后放松警惕。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "至于真正的魔<r=BOSS></r>王在哪里……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "就在那里！真正的魔<r=BOSS></r>王，就藏在那个衣架后面的夏洛克里面！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": {
+    "cn_f": "顺便一提，我现在穿的魔<r=BOSS></r>王的衣服，全都是从她身上扒下来的~",
+    "cn_m": "顺便一提，我现在穿的魔<r=BOSS></r>王的衣服，全都是从他身上扒下来的~"
+   },
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "那这样一来，玩偶服里的魔<r=BOSS></r>王，现在会是什么样子呢～？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "（玩偶服里面……难道说……）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕……咕咕嘎嘎？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊哈哈。隔着玩偶服都能看出你脸红了哦～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "（……冷、冷静，冷静。只是浪费了一个回合而已，之后找机会再出手也行。现在还是优先离开这里吧。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "想跑？这次我可不会让你逃掉！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "（往左逃……不，往右，但右边那个夏洛克堵住了……那个夏洛克玩偶服里面……什么都没穿……）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "还有工夫东张西望？这样下去，你就要输给小禾了哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕……咕嘎！！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "呼，终于抓到你了……嘿嘿，明明刚才还那么灵活，怎么突然就手忙脚乱起来了呢？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好了，让我看看你的真面目……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎嘎……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "外面的动静……是你搞的鬼吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "凶手夏洛克",
+   "text": "咕嘎嘎——！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不是？那是怎么回事……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "糟了，难道外面的人出事了……！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没办法，暂时休战，先去看看外面什么情况吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "怎么回事？！舞台消失了？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "星骸",
+   "text": "嘶——！！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "又是星骸？而且数量好像比刚才还多。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "不过只要稍微碰一下就会消失，很轻松——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "星骸",
+   "text": "咕噜噜！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哇啊！这攻击怎么是真的啊？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "爱歌",
+   "text": "地、地板真的裂开了？！这也是节目效果吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "青叶",
+   "text": "呃，艾瑞雅女士？这个展开……剧本里应该没写吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "艾瑞雅",
+   "text": "……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "星骸",
+   "text": "嘶——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "糟了，被它们发现了！全都朝休息室涌过来了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "怎么办，魔<r=BOSS></r>王还在里面没有恢复意识呢……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "小禾，退后！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "没事吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "夏花？苍兰？你们两个怎么醒了……等等，刚才那个夏洛克去哪儿了？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "夏洛克……？我刚刚才醒，只看到了这些星骸和小禾而已。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "我也是。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "可恶，怎么又被它逃掉了～～～",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "大型星骸",
+   "text": "——————！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "夏花",
+   "text": "这个声音是……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "苍兰",
+   "text": "有大家伙要登场了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "算了，夏洛克的事之后再说！先把眼前的家伙打倒吧！！！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

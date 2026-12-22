@@ -515,7 +515,7 @@
    "k": "condition_branch",
    "group": "unlock:1",
    "labels": [
-    "若已阅读《13B 沙蝎的野望》"
+    "若条件始终成立"
    ]
   },
   {
@@ -598,7 +598,7 @@
    "k": "condition_branch",
    "group": "unlock:2",
    "labels": [
-    "若已阅读《05B 亿万》，且已选择《05B 亿万》中的「联合玛蒂尔达」"
+    "若条件始终成立"
    ]
   },
   {

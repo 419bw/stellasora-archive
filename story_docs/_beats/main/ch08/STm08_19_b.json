@@ -2436,7 +2436,7 @@
    "k": "condition_branch",
    "group": "unlock:a_15",
    "labels": [
-    "若已阅读《终局 天下静谧》"
+    "若条件始终成立"
    ]
   },
   {

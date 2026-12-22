@@ -1,0 +1,815 @@
+{
+ "heading": "# 掌间星芒",
+ "info_title": "唱片信息",
+ "info": [
+  "- **唱片 ID**：`214072`",
+  "- **关联角色**：小禾（圣夜）",
+  "- **AVG 剧本**：`CG_disc4072`"
+ ],
+ "recap": "触手可及的光芒啊，请化作我掌间的星星，将她们照亮。",
+ "body_title": "逐句台词",
+ "meta": {
+  "recap": "触手可及的光芒啊，请化作我掌间的星星，将她们照亮。",
+  "episode": "记忆回想",
+  "title": "掌间星芒"
+ },
+ "appendix": {
+  "title": "唱片附文（DiscIP 表 StoryDesc 原文）",
+  "note": "与上面的 AVG 剧本是两份文本：这段是唱片自带的散文，剧本里没有对应的台词。",
+  "prose": "很久很久以前，在菲莱灰城区一间昏暗的阁楼里，住着一位名叫小禾的女孩。\n和她一起生活的，是她视作家人的“枫姐”与“夏花”。\n\n还记得那年雪愿节，雪下得很大，白白的积雪堆满了窗沿。\n小禾正无所事事地摆弄着手中的玩偶，房间的另一头传来了一声叹息。\n“哎……真不巧，香料好像都用完了……”\n接着是一阵冲着自己而来的脚步声。\n是手上正拎着汤勺的枫姐。\n“小禾、夏花，抱歉，可以帮姐姐去银城区的集市跑一趟吗？”\n小禾一听到要出门，便下意识地想要缩回被窝。\n只是，身旁的夏花并没有给她这个机会——\n她一把掀开被褥，将外套递给了小禾。\n“走吧。”\n“呜……再让我躺一会儿嘛，就一会儿！”\n……\n\n外面的气温虽然很低，但好在有枫姐做的厚实外套御寒。\n而且，越是往银城区走，路面上的积雪也就越少。\n……同时，也越来越明亮起来。\n\n在城区中央，有一座正在散发光芒的高塔……\n\n跨过最后一座石桥，两人来到了集市前的广场。\n也总算见到了那座发光的“高塔”——\n\n那是一棵屹立在广场中央的雪愿树，足足有七八个小禾那么高。\n雪愿树的枝头上挂满了灯带，一串连着一串，十字光芒交相辉映。\n就像是有人把整片夜空的星星都摘了下来\n\n最后，光芒又落在聚集于此的人群脸上。\n没错，生活在这里的人们，似乎连笑容都是发着光的。\n那是在灰城区长大的小禾从未见过的光景。\n\n“……真好啊~”\n小禾感叹道，身旁的夏花虽然没说话，但眼中也映着那片光芒。\n两个女孩在这片光芒中驻足许久。\n直到一阵铃铛声响，才想起还揣着枫姐给的朵拉。\n……\n\n回家的路上，小禾还时不时地回头望向那片光芒。\n但随着两人越走越远，几座拱桥过后，黑暗很快便将其吞没。\n现在，灰城区的小巷中，\n只剩下透过窗子的昏黄灯光，堪堪铺在脚下的楼梯上。\n不知为何，小禾心里忽然空落落的。\n“小禾，小心脚下。”\n走在前方的夏花回头提醒道。\n回过神来，小禾摇了摇头，继续爬起楼梯。\n……\n\n没过多久，阁楼门缝里飘出的阵阵香气，就把那一点点落寞赶跑了。\n但随之而来的却是困惑。\n“奇怪……”\n“怎么了小禾？”\n“这个香味……枫姐不是说香料用光了吗？”\n\n两人带着疑问推开房门。\n\n“欢迎回家！\n雪愿节快乐，锵锵~”\n\n屋子正中立着一棵小小的雪愿树。\n站在树旁的，是比它稍高一点的枫姐。\n原来“香料用完了”只是个借口，枫姐的真正想做的，是给两个人一个惊喜。\n\n“这是给小禾的礼物，冲浪夏洛克手偶~”\n“哈哈哈，好像跟这个季节有点不搭呢。\n不过上次小禾说梦见夏洛克在冲浪，我就把它做出来啦~”\n“然后是夏花的……”\n枫姐一边说着，一边从那棵小小的雪愿树后面拿出礼盒。\n\n说实话，这棵树上的光真的很微弱，根本比不上广场上那一棵。\n它既照不亮窗外的小巷，也照不亮灰城区的冬夜。\n但此时此刻，这点光好像又已经足够了。\n它填满了这间小屋，也填满了……\n小禾心里的那个空洞。\n……\n\n“把整片夜空的星星都摘下来什么的，要费不少力吧……”\n“但是……如果只是一点小小的星芒呢？”\n“只照亮身边的几个人的话——”\n“我想，我也做得到。”\n深夜，小禾钻进暖呼呼的被窝里，肚子被食物填得圆鼓鼓的。\n她依偎在枫姐和夏花中间，如是想道。"
+ },
+ "beats": [
+  {
+   "k": "talk",
+   "speaker": "颤巍巍的婆婆",
+   "text": "不好意思，能麻烦二位帮我个忙吗？我想把家门口雪愿树上的星星取下来。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小事一桩，交给我吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哇~好漂亮的星星！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "颤巍巍的婆婆",
+   "text": "呵呵呵，正好雪愿节也结束了，喜欢的话就送给你们吧。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哎？！真的可以收下吗？谢谢婆婆！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "……家家户户都把装饰收起来了。雪愿节，真的结束了啊……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "是啊是啊，真是可惜……过节时的氛围多好啊~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "一到晚上，整条街都会一下子点亮起来。光是看着就让人觉得心里暖洋洋的。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "哈哈，确实。对了，那颗星星你打算怎么处置？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这个嘛……有了！干脆挂到协会之家的天花板上吧！这样每天都能体验到过节的感觉了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "着急的孩子们",
+   "text": "雪夜侦探！雪夜侦探——！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "喂，大侦探，好像又有新委托了哦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "别急别急，雪天路滑，要小心摔倒嘛~说吧，又有什么大案子需要本侦探出马？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "不是什么大案子……但确实需要借用一下雪夜侦探的智慧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哦？那你们可找对人了，本侦探可是智慧的化身！所以到底是什么事啊？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "那个……有没有什么办法，让雪愿节不要结束？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "咦？不想让雪愿节结束……这是什么意思？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "呃……我们想帮一个好朋友的忙。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "她因为重病在医院住了好长时间……不过，昨天她终于出院回家了，现在还能出门走动了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "哎，那不是很好吗？这和你们的委托有什么关系吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "等等，“昨天才回来”……难道说，她错过雪愿节了吗？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "嗯……我们还听说，她住院花了很多很多钱……今年，她的爸爸妈妈都没有钱买礼物了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "所以，我们给她准备了礼物，想让她好好享受今年的雪愿节！可是，街上已经完全看不出雪愿节时的模样了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此，所以你们才在找“能让雪愿节不要结束”的方法啊。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "拜托了，小禾前辈！请不要让雪愿节结束！报酬我们都准备好了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "神情迫切的少女从背后取下一把小小的弩，郑重地递给了小禾。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这是，手弩？等等，刚才你叫我“前辈”？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "嗯，其实……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "在小禾前辈成为雪夜侦探之前，我就在报纸上看过花令旅团的报道了！我觉得报纸上，那个拿着手弩的小禾前辈，非常帅气！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊~说起来，好久之前确实接受过采访。原来你也看过那篇报道啊。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "嗯！我一直想成为像前辈一样帅气的旅人，所以现在正在练习手弩。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "这么说来，这把手弩对你而言应该是非常重要的吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "嗯，它确实是我的宝贝……可是，为了朋友，我愿意把它送给前辈！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "我们也带了自己的宝贝，希望雪夜侦探能收下我们的心意！所以拜托你，帮我们想想办法吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哇！停停停停停！一下子这么多东西往我怀里塞，不小心弄坏了怎么办！我答应你们的委托还不行吗。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "……不过，你们可要想好了哦？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "嗯！我们想好了！我们一定要让她再次露出笑容！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "她是我们最好的朋友！为了她，我们愿意付出！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "最好的朋友……都说到这个份上了，本侦探也不好推脱了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "好——我答应你们！这个难题，就交给本侦探解决吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "至于谢礼嘛，等大功告成之后再说。大家先收回去吧~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "谢谢你，小禾前辈！对了，那有什么是我们能帮上忙的吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "帮忙吗……先等等。我倒是还有个问题，究竟是谁规定过了雪愿日就不能过雪愿节了？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "咦？是谁啊……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此，我懂了。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哦，不愧是我可靠的助手，这么快就发现了~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "毕竟你才说过嘛。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这个嘛……有了！干脆挂到协会之家的天花板上吧！这样每天都能体验到过节的感觉了——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "最重要的不是日期，而是氛围。只要再创造出类似的氛围就行了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "确实啊……雪愿节虽然只有那一天，但街上的装饰早就提前挂起来了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "没错没错，只要看到那些装饰，大家就会觉得“又到了雪愿节喽！”，对吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": "对！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "所以说啊，就算不能把时间倒回雪愿节当天，我们也可以通过装饰，来重新营造出雪愿节的气氛嘛~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "那要去她家装饰吗……？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "家里当然也可以，不过既然要搞，不如搞得更热闹一点！比如说……把广场上的大树再装饰成雪愿树！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "善良的男孩",
+   "text": "雪……雪愿树？！太棒了，雪愿树是最能代表雪愿节的装饰了吧！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "很好，作战内容已经决定好了！要让广场重回雪愿节氛围，需要装饰品、礼物，还有……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "可是，负责点亮雪愿树的雪愿树精灵已经不在了……她是不是回家了……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "雪愿树的精灵……难道是菈露？希望能联系上她，总之先试试看吧……",
+   "thought": true,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "放心啦！别忘了，我可是聪明绝顶的雪夜侦探！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "雪愿树精灵我来找，装饰广场就交给大家啦！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "孩子们",
+   "text": "好！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "小禾，你打算怎么找雪愿树精灵？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "雪愿树精灵，只是个传说而已吧。所·以·呢……魔<r=BOSS></r>王，我有一计，且听我道来~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来如此，这样一来就稳了！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "不久，夜幕降临。广场的大树上挂满了装饰品和缎带，树下摆着五颜六色的礼物盒。仿佛只有这片广场，重新回到了雪愿节当天的晚上。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "而今晚的主人公，则正被孩子们和邻居们簇拥着，蒙着眼睛，一步步朝雪愿树走来。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "确认主人公已经来到雪愿树下，我向小禾递了个眼神。小禾看见信号，随即便爬上梯子。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小小禾",
+   "text": "要摘下夜空中所有的星星，一定很辛苦吧……不过，如果只需要一点小小的星光……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "我一定也能做到。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "吼吼吼，我是雪愿树精灵！今年破例，把雪愿节又带回来一次！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "病弱的女孩",
+   "text": "咦？！雪愿树精灵？！这是怎么回事？！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "大家，要开始咯~！三——二——一——",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "众人",
+   "text": "雪愿节快乐！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "小禾把星星装饰挂在树顶，向其中注入自己的魔力。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "触手可及的光芒啊，请化作掌间的星星，将我身边这一方小小的冬夜照亮……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "少女将愿望化作话语，星星开始散发出温暖的光。接着，光芒一个又一个地落进孩子们挂上的装饰里，转眼间便包裹住了整棵雪愿树。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "眼中映出那片光辉的人，无论是大人还是孩子，脸上都浮现出了幸福的笑容。当然，那位大病初愈的少女，也不例外。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "（真怀念啊……回想起第一次看到雪愿树的那天了。那时候我们都还小，还没有当上旅人呢。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "（灰城区的夜晚明明一片漆黑，正在过雪愿节的银城区却亮晶晶的……我那时……真的很羡慕。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "（所以我才想到，“要摘下满天星星，装饰在家里”……当然，那种事是不可能实现的。可是——）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "枫",
+   "text": "雪愿节快乐！锵锵~！今年我们家也有雪愿树了哦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "（虽然和银城区的树比起来，只是一棵很小很小的雪愿树……可它真的无比耀眼。）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "（喂，从前那个小小的我……那时候，你不是想着——“只照亮身边的几个人的话，我想，我也做得到”吗？）",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "呵呵呵，现在已经做到了吧，就像那天的枫姐那样……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "旁白",
+   "text": "小禾看着下方欢天喜地的孩子们，露出了满足的神情。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "那个，小禾前辈！谢谢你！这是我们说好的谢礼！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "啊……谢礼这件事还是算了。成为旅人是你的梦想对吧？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "嗯、嗯……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "所以你还是自己留着吧。以后伙伴遇到危险的时候，还得靠它来守护大家呢~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "为首的女孩",
+   "text": "……嗯，我明白了，小禾前辈！谢谢你！",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "原来小禾这么会照顾人啊，真让人意外。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "哎~你现在才发现吗？那句“让人意外”还真是多余啦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "……不过，也许是受了某个人影响吧。或许多管闲事也不赖呢。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "你是说枫姐吗？",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "……也不只是枫姐啦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "魔王",
+   "text": "嗯？那是夏花？还是冬香……",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "保——密！好了，一年过两次雪愿节可是相当稀有的。魔<r=BOSS></r>王一定要把这棵树的光芒牢牢记在心底哦~",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  },
+  {
+   "k": "talk",
+   "speaker": "小禾",
+   "text": "这样一来，我费尽心思忙活了一场也算是值得啦。",
+   "thought": false,
+   "sticker": false,
+   "channel": "talk"
+  }
+ ]
+}

@@ -813,7 +813,7 @@
    "k": "condition_branch",
    "group": "unlock:t_1",
    "labels": [
-    "若已阅读《终局 指尖的沙》、《终局 身旁的她》、《终局 遥远的塔》"
+    "若条件始终成立"
    ]
   },
   {
@@ -844,7 +844,7 @@
    "k": "condition_branch",
    "group": "unlock:t_1",
    "labels": [
-    "否则，若已阅读《终局 指尖的沙》、《终局 身旁的她》"
+    "否则，若条件始终成立"
    ]
   },
   {
@@ -899,7 +899,7 @@
    "k": "condition_branch",
    "group": "unlock:t_1",
    "labels": [
-    "否则，若已阅读《终局 指尖的沙》"
+    "否则，若条件始终成立"
    ]
   },
   {
