@@ -12,7 +12,11 @@
  "meta": {
   "recap": "你们选择隐瞒亮粉线索，随后让众人分散，并在门前撒下亮粉设局。然而没想到，凶手却身披玩偶服行凶，可怜的爱歌惨遭淘汰。",
   "episode": "第六话",
-  "title": "狡猾的凶手"
+  "title": "狡猾的凶手",
+  "evidences": [
+   "Ee1517",
+   "Ee1525"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -505,6 +509,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1517"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "不对，是穿着玩偶服的凶手！你这家伙到底是谁？！",
@@ -679,6 +687,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1525"
   },
   {
    "k": "talk",

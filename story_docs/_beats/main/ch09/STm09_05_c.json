@@ -15,10 +15,21 @@
  "meta": {
   "recap": "安琪最终的底牌是黑城堡棋子，她令星塔坠落毁灭了一切。\n维塔以格式化自己为代价，将一切真相和盘托出。\n你开始思考，如何抵达命运的终局……",
   "episode": "终局",
-  "title": "遥远的塔"
+  "title": "遥远的塔",
+  "evidences": [
+   "E1007"
+  ],
+  "jump_back": {
+   "stem": "STm09_00_b",
+   "idx": 959
+  }
  },
  "appendix": null,
  "beats": [
+  {
+   "k": "evidence",
+   "ev": "E1007"
+  },
   {
    "k": "scene",
    "time": "??:??",

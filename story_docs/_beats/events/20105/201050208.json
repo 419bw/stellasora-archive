@@ -12,7 +12,11 @@
  "meta": {
   "recap": "通过串联现场收集到的几处关键线索，你与小禾很快还原出了青叶与凶手的行动轨迹，却依旧无法锁定的凶手的身份。就在这时，你的无心之举，让一枚关键的脚印成功显现了出来……",
   "episode": "第五话",
-  "title": "罪证显现"
+  "title": "罪证显现",
+  "evidences": [
+   "Ee1524",
+   "Ee1516"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -392,6 +396,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1524"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "哼哼，这样一来青叶和凶手的行动路线，就都被我们推出来了。",
@@ -766,6 +774,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1516"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "门口发现的这几枚脚印都是冲着休息室外的……但只有这一枚，方向是反的。",
@@ -910,6 +922,28 @@
    "channel": "talk"
   },
   {
+   "k": "choice",
+   "kind": "major",
+   "prompt": "",
+   "options": [
+    [
+     "展开一场测试",
+     "",
+     "Ee1532"
+    ],
+    [
+     "隐藏调查结果",
+     "",
+     "Ee1533"
+    ]
+   ],
+   "style": "spotlight"
+  },
+  {
+   "k": "branch_open",
+   "option": "展开一场测试"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "哼，就算分辨不出来脚印尺寸，也难不倒名侦探小禾！",
@@ -926,6 +960,10 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "隐藏调查结果"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "如果没有确凿的把握，还是别随便打草惊蛇了。",
@@ -940,6 +978,12 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "merge",
+   "count": 2,
+   "forks": 1,
+   "silent": []
   }
  ]
 }

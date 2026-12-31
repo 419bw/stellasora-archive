@@ -629,7 +629,7 @@ expected = {p['page'] for p in published} | {'index.html', 'main/index.html', '4
                                           'dispatch', 'anecdotes', 'returnee',
                                           'soldier')} | \
            main_battle_archive_pages | \
-           {'events/10106/index.html', 'events/20101/index.html'} | \
+           {'events/10106/index.html', 'events/20101/index.html', 'events/20105/index.html'} | \
            activity_battle_pages | set(GATE.page_urls())
 print('HTML 总数 %d   未登记的页面 %d   该有却没有的页面 %d'
       % (len(html_all), len(html_all - expected), len(expected - html_all)))
@@ -653,7 +653,7 @@ for bp in (activity_battle_pages | main_battle_archive_pages):
     if 'story-nav' not in h_txt:
         bt_errs.append(('战斗档案缺少故事导航', bp))
 
-for act_id in ('10106', '20101'):
+for act_id in ('10106', '20101', '20105'):
     if GATE.is_group('events', act_id):
         continue  # still locked: the URL holds a notice page, not a topology map
     act_map_p = os.path.join(SITE, 'events', act_id, 'index.html')
@@ -878,17 +878,19 @@ def lua_major_choices(stem):
         cut = re.search(r'\n\s*\}\s*\},', seg)
         if cut:
             seg = seg[:cut.start()]
-        strings = re.findall(r'"((?:[^"\\]|\\.)*)"', seg)
-        prefabs = [i for i, s in enumerate(strings) if s.startswith('AvgChoice_')]
+        # 与 pipeline/passes.py 一致按 7 槽定长步长解析：兼容无 AvgChoice_ 图标槽的
+        # 新式重大抉择（20105 的 STev_15_05/07 文案落在第 4 槽 desc 位）。
+        tokens = re.findall(r'"((?:[^"\\]|\\.)*)"|(-?\d+)|\b(true|false|nil)\b', seg)
+        param = [s if s != '' else (int(n) if n != '' else b) for s, n, b in tokens]
         opts = []
-        for k, i in enumerate(prefabs):
-            stop = prefabs[k + 1] if k + 1 < len(prefabs) else len(strings)
-            block = strings[i + 1:stop]
-            if not block:
-                continue
-            title = block[0]
-            ev = next((s for s in block[1:] if re.fullmatch(r'E[A-Za-z0-9_]+', s)), '')
-            opts.append((title, ev))
+        for start in (1, 8, 15):
+            if start + 6 >= len(param):
+                break
+            _icon, _flag, title, desc, _u1, ev, _u2 = param[start:start + 7]
+            t = title if isinstance(title, str) and title else (desc if isinstance(desc, str) else '')
+            ev_s = ev if isinstance(ev, str) and re.fullmatch(r'E[A-Za-z0-9_]+', ev) else ''
+            if t:
+                opts.append((t, ev_s))
         if opts:
             out.append(opts)
     return out
@@ -910,7 +912,7 @@ def clean_opt(s):
 def html_choice_blocks(html):
     """[(option text, badge target text or None)] per .major-options block, in order."""
     blocks = []
-    for m in re.finditer(r'<ul class="options major-options">(.*?)</ul>', html, re.S):
+    for m in re.finditer(r'<ul class="options major-options[^"]*">(.*?)</ul>', html, re.S):
         opts = []
         for li in BADGE_LI.findall(m.group(1)):
             om = re.search(r'<div class="opt-main"><b>(.*?)</b>', li)
@@ -946,12 +948,15 @@ def resolve_act_badge(p, ev):
     """Events: EvId -> child activity level -> its page (child of this page only)."""
     cur_id = str(p['id'])
     want = None
-    for level_id, row in ACT_EVID.items():
-        if row.get('EvId') != ev:
-            continue
-        cond = ACT_COND.get(str(level_id), {})
+    for level_id, cond in ACT_COND.items():
         pars = (cond.get('ActivityStoryIdA') or []) + (cond.get('ActivityStoryIdB') or [])
-        if cur_id in [str(x) for x in pars]:
+        if cur_id not in [str(x) for x in pars]:
+            continue
+        ev_refs = cond.get('EvIdsA') or []
+        matched = any((ACT_EVID.get(str(eid)) or {}).get('EvId') == ev for eid in ev_refs)
+        if not matched:
+            matched = (ACT_EVID.get(str(level_id)) or {}).get('EvId') == ev
+        if matched:
             want = events_page_by_id.get(str(level_id))
             break
     if not want or not want.get('page'):

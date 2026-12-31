@@ -15,7 +15,11 @@
  "meta": {
   "recap": "阴谋败露的约瑟夫假意投降，\n但他却在最后一刻放出翠煌之刃偷袭了你。\n尽管知晓了部分真相，但代价却是性命。",
   "episode": "终局",
-  "title": "约瑟夫"
+  "title": "约瑟夫",
+  "jump_back": {
+   "stem": "STm05_08",
+   "idx": 894
+  }
  },
  "appendix": null,
  "beats": [

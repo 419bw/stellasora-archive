@@ -15,7 +15,11 @@
  "meta": {
   "recap": "你试图通过惊吓刺激冬香的胆量。\n你伪装成魔物，却招来了真正的魔物……\n你的确成功了，但代价是你的性命。",
   "episode": "终局",
-  "title": "刺激疗法"
+  "title": "刺激疗法",
+  "jump_back": {
+   "stem": "STm03_05",
+   "idx": 498
+  }
  },
  "appendix": null,
  "beats": [

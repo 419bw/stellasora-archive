@@ -15,10 +15,21 @@
  "meta": {
   "recap": "你决定带上安琪，亲自成为诱饵，开着绿洲号冲出包围圈。\n在沙蝎的掩护下，你们似乎终于甩开了身后的追兵。\n但眼前这片莫名的“海”，将你的生路彻底隔开……",
   "episode": "终局",
-  "title": "身旁的她"
+  "title": "身旁的她",
+  "evidences": [
+   "E1006"
+  ],
+  "jump_back": {
+   "stem": "STm09_00_b",
+   "idx": 959
+  }
  },
  "appendix": null,
  "beats": [
+  {
+   "k": "evidence",
+   "ev": "E1006"
+  },
   {
    "k": "scene",
    "time": "18:45",

@@ -12,7 +12,10 @@
  "meta": {
   "recap": "为了测试出谁有嫌疑，小禾想到了通过观察大家下意识对“假证物”的反应来做判断，然而这似乎并不奏效。不过，倒是推算出了每回合的时间分布……",
   "episode": "第三话",
-  "title": "下意识的反应"
+  "title": "下意识的反应",
+  "evidences": [
+   "Ee1523"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -567,6 +570,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1523"
   },
   {
    "k": "talk",

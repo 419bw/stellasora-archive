@@ -159,6 +159,61 @@ def load_activity_battle_pages(sec_pages):
     return res
 
 
+def load_activity_clue_boards(pages, gate):
+    """Build per-activity clue board payloads for unlocked events with visible clues."""
+    evid_file = os.path.join(ROOT, 'data', 'StellaSoraData', 'CN', 'bin', 'ActivityStoryEvidence.json')
+    lang_file = os.path.join(ROOT, 'data', 'StellaSoraData', 'CN', 'language', 'zh_CN', 'ActivityStoryEvidence.json')
+    if not os.path.exists(evid_file) or not os.path.exists(lang_file):
+        return {}
+    evid_data = json.load(open(evid_file, encoding='utf-8'))
+    evid_lang = json.load(open(lang_file, encoding='utf-8'))
+
+    event_by_id = {str(p['id']): p for p in pages if p['family'] == 'events'}
+    obtained_by_ev = {}
+    for p in pages:
+        if p['family'] != 'events':
+            continue
+        bp = os.path.join(SRC, '_beats', p['page'][:-5] + '.json')
+        if not os.path.exists(bp):
+            continue
+        doc = json.load(open(bp, encoding='utf-8'))
+        for ev in (doc.get('meta', {}).get('evidences') or ()):
+            obtained_by_ev.setdefault(ev, p)
+
+    boards = collections.defaultdict(list)
+    for k in sorted(evid_data, key=lambda x: int(x) if str(x).isdigit() else str(x)):
+        row = evid_data[k]
+        if not row.get('visible'):
+            continue
+        # ActivityId ends with stage-tab suffix (2010502 -> group 20105)
+        raw_act = str(row.get('ActivityId') or '')
+        act_id = int(raw_act[:-2]) if len(raw_act) > 5 and raw_act[:-2].isdigit() else None
+        if act_id is None or gate.is_group('events', act_id):
+            continue
+        ev_id = row.get('EvId') or ''
+        name = (evid_lang.get(row.get('Name') or '') or ev_id).strip()
+        desc = (evid_lang.get(row.get('Desc') or '') or '').strip()
+        unlock = (evid_lang.get(row.get('UnlockDesc') or '') or '').strip()
+        if unlock and unlock == desc:
+            unlock = ''
+        # 20105 的 Ee1528 把涂黑态（■■）放在 UnlockDesc、完整版放在 Desc，按内容识别方向
+        if unlock and '■' in unlock and '■' not in desc:
+            desc, unlock = unlock, desc
+        obt_p = obtained_by_ev.get(ev_id)
+        unl_p = event_by_id.get(str(row.get('UnlockStoryId') or ''))
+        boards[act_id].append({
+            'ev': ev_id,
+            'name': name,
+            'desc': desc,
+            'unlock': unlock,
+            'obtained': {'code': obt_p.get('code') or '', 'title': obt_p.get('title') or '',
+                         'page': obt_p['page']} if obt_p else None,
+            'unlocked_in': {'code': unl_p.get('code') or '', 'title': unl_p.get('title') or '',
+                            'page': unl_p['page']} if unl_p else None,
+        })
+    return dict(boards)
+
+
 def build_navigation_index(pages, chapters, act_battle_pages=None):
     """Precompute previous, next, and branching targets for every story page."""
     nav_index = {}
@@ -345,12 +400,20 @@ def build_navigation_index(pages, chapters, act_battle_pages=None):
                     })
             nav_index[p['page']] = {'prev': prev_items, 'next': next_items}
             if len(ch_ids) > 1:
-                # option jump EvId -> branch activity level (ActivityStoryEvidence)
+                # option jump EvId -> branch activity level:
+                # 20105+ stores condition gate clues in ActivityStoryCondition.EvIdsA
+                # (referencing ActivityStoryEvidence rows whose Id != level Id);
+                # older activities put the EvId row directly under str(ch_id).
                 ev_to_act = {}
                 for ch_id in ch_ids:
-                    ev = act_evidence.get(str(ch_id))
-                    if ev:
-                        ev_to_act.setdefault(ev, ch_id)
+                    cond = cond_data.get(str(ch_id), {})
+                    ev_refs = cond.get(ALL_EVID_FIELD) or []
+                    evs = [act_evidence.get(str(eid)) for eid in ev_refs]
+                    if not any(evs):
+                        evs = [act_evidence.get(str(ch_id))]
+                    for ev in evs:
+                        if ev:
+                            ev_to_act.setdefault(ev, ch_id)
                 groups = []
                 for choice in (p.get('major_choices') or []):
                     targets = []
@@ -556,16 +619,42 @@ def main():
         for url in item['pages']:
             write(os.path.join(SITE, *url.split('/')), locked_notice_page(item, url))
 
-    # 4. Detailed script pages (507 pages) — rendered from the PageDoc sidecars
+    # 4. Detailed script pages — rendered from the PageDoc sidecars
     #    (story_docs/_beats/*.json, written by build_story's record_page); the
     #    story_docs md files remain the human-review source but are not read here.
+    clue_boards = load_activity_clue_boards(pages, gate)
+    event_by_stem = {
+        p['stems'][0]: p for p in pages
+        if p['family'] == 'events' and p.get('stems')
+    }
     for rec in pages:
         beats_path = os.path.join(SRC, '_beats', rec['page'][:-5] + '.json')
         doc = json.load(open(beats_path, encoding='utf-8'))
         page_rel = rec['page']
         cur_nav = nav_index.get(page_rel)
         cur_branches = branch_index.get(page_rel)
-        html = render(rec.get('family'), 'reading', rec, doc, nav_info=cur_nav, branch_targets=cur_branches)
+        act_id = rec['group'].get('id') if rec['family'] == 'events' else None
+        clue_board = None
+        if act_id in clue_boards:
+            cur_d = depth_of(page_rel)
+            clue_board = []
+            for item in clue_boards[act_id]:
+                entry = dict(item)
+                for key in ('obtained', 'unlocked_in'):
+                    ref = entry.get(key)
+                    if ref:
+                        entry[key] = {'code': ref['code'], 'title': ref['title'],
+                                      'url': rel(cur_d, ref['page'])}
+                clue_board.append(entry)
+        jb_info = None
+        jb = doc.get('meta', {}).get('jump_back')
+        if jb and jb.get('stem') in event_by_stem:
+            tp = event_by_stem[jb['stem']]
+            jb_info = {'code': tp.get('code') or '', 'title': tp.get('title') or '',
+                       'url': rel(depth_of(page_rel), tp['page'])}
+        html = render(rec.get('family'), 'reading', rec, doc,
+                      nav_info=cur_nav, branch_targets=cur_branches,
+                      clue_board=clue_board, jump_back=jb_info)
         write(os.path.join(SITE, page_rel.replace('/', os.sep)), html)
 
     # 5. SEO artifacts (sitemap / robots / 404). The URL set shares the SAME

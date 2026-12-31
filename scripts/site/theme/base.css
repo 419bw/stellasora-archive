@@ -2309,3 +2309,29 @@ mark.q-hit {
   font-weight: 700;
   color: var(--text-subtle);
 }
+
+/* 通用弹层与扫描揭露关键帧（供族级组件复用；放 theme/ 避免族作用域 lint 误报 from/to） */
+@keyframes clueSwap {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes scanReveal {
+  from { clip-path: inset(0 0 100% 0); }
+  to   { clip-path: inset(0 0 0 0); }
+}
+@keyframes scanConceal {
+  from { clip-path: inset(0 0 0 0); }
+  to   { clip-path: inset(0 0 100% 0); }
+}
+@keyframes scanBarDown {
+  0%   { top: -22px; opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+@keyframes scanBarUp {
+  0%   { top: 100%; opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { top: -22px; opacity: 0; }
+}

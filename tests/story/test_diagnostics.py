@@ -255,7 +255,8 @@ def test_evidence_resolution_and_unknown_registration(ev_id, overrides, expected
 
 
 def _major_commands(stem=None):
-    return [Command(0, 'SetMajorChoice', ['a_1', 'AvgChoice_item_01', '放弃思考', 'E101'])]
+    return [Command(0, 'SetMajorChoice',
+                    ['a_1', 'AvgChoice_item_01', 0, '放弃思考', '', '', 'E101', 0])]
 
 
 @pytest.mark.parametrize('item, commands, expected, diagnostic', [

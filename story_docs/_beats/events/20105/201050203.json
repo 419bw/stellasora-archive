@@ -12,7 +12,16 @@
  "meta": {
   "recap": "战斗中小禾识破星骸是幻象，并指出台上的青叶只是昏迷，剧场上空响起掌声，绯瞳传讯三魔女之一的艾瑞雅降临舞台，向到场众人宣布了本场游戏的规则。",
   "episode": "第二话",
-  "title": "欢迎来到星塔剧场"
+  "title": "欢迎来到星塔剧场",
+  "evidences": [
+   "Ee1520",
+   "Ee1521",
+   "Ee1530",
+   "Ee1529",
+   "Ee1531",
+   "Ee1522",
+   "Ee1528"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -369,6 +378,14 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1520"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1521"
+  },
+  {
    "k": "talk",
    "speaker": "弗拉维奥的魔女",
    "text": "准备好了吗，艾瑞雅大人的新节目就要开始了～！",
@@ -465,12 +482,20 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1530"
+  },
+  {
    "k": "talk",
    "speaker": "艾瑞雅",
    "text": "三号选手，是来自我们弗拉维奥的魔法少女，爱歌小姐。",
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1529"
   },
   {
    "k": "talk",
@@ -511,6 +536,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1531"
   },
   {
    "k": "talk",
@@ -785,6 +814,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1522"
+  },
+  {
    "k": "talk",
    "speaker": "艾瑞雅",
    "text": "当凶手已经淘汰了两人，且回合结束时，如果侦探还没有找出凶手，即为凶手获胜。如果在此之前找出凶手，就是侦探获胜。",
@@ -895,6 +928,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1528"
   },
   {
    "k": "talk",

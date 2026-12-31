@@ -12,7 +12,11 @@
  "meta": {
   "recap": "凶手不知道用了什么方法，现场找不到那件玩偶服，线索中断，而小禾也对放跑了凶手的事感到自责，然而，你却并不这么认为……事实上，被逼入绝境的人反倒是凶手。",
   "episode": "第七话",
-  "title": "隐藏的规则"
+  "title": "隐藏的规则",
+  "evidences": [
+   "Ee1518",
+   "Ee1526"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -287,6 +291,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1518"
   },
   {
    "k": "talk",
@@ -945,6 +953,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1526"
+  },
+  {
    "k": "talk",
    "speaker": "魔王",
    "text": "没错，百分之百是我了。",
@@ -1097,6 +1109,28 @@
    "channel": "talk"
   },
   {
+   "k": "choice",
+   "kind": "major",
+   "prompt": "",
+   "options": [
+    [
+     "控制住嫌疑人",
+     "",
+     "Ee1534"
+    ],
+    [
+     "布置好新陷阱",
+     "",
+     "Ee1535"
+    ]
+   ],
+   "style": "spotlight"
+  },
+  {
+   "k": "branch_open",
+   "option": "控制住嫌疑人"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "哼哼，既然可以主动出击，那就好办了~",
@@ -1113,6 +1147,10 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "布置好新陷阱"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "还是老样子，来布置陷阱吧！",
@@ -1127,6 +1165,12 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "merge",
+   "count": 2,
+   "forks": 1,
+   "silent": []
   }
  ]
 }

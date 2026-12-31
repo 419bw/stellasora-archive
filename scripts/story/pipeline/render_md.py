@@ -42,7 +42,9 @@ def beat_lines(beats):
         elif k == 'branch_open':
             lines += ["", "> **[若选「%s」↓]**" % md(b['option'])]
         elif k == 'merge':
-            if b['forks'] > 1:
+            if b.get('loop'):
+                mk = "> **[↩ 以上 %d 处调查到此结束，可返回调查板继续查阅]**" % b['count']
+            elif b['forks'] > 1:
                 mk = "> **[▲ 以上 %d 层嵌套抉择的 %d 条分支台词，到此统一汇合]**" % (b['forks'], b['count'])
             elif b['count'] == 1:
                 mk = "> **[▲ 以上台词只出现在所选分支，其余选项直接进入下一段]**"
@@ -55,7 +57,8 @@ def beat_lines(beats):
         elif k == 'choice':
             label = {'major': '重大抉择', 'personality': '玩家抉择',
                      'generic': '玩家回应' if len(b['options']) == 1 else '抉择',
-                     'phone': '通讯回复抉择'}[b['kind']]
+                     'phone': '通讯回复抉择',
+                     'loop': '调查循环'}[b['kind']]
             prompt = "：%s" % md(b['prompt']) if b['prompt'] else ""
             lines += ["", "> **[%s%s]**" % (label, prompt)]
             lines += variant_lines(b['prompt'], '> ')

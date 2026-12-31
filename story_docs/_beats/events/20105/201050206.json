@@ -12,7 +12,14 @@
  "meta": {
   "recap": "你与小禾一同搜查了休息室，\n找到了不少线索，\n可以在线索笔记中查看。",
   "episode": "第四话",
-  "title": "搜证！休息室中"
+  "title": "搜证！休息室中",
+  "evidences": [
+   "Ee1506",
+   "Ee1507",
+   "Ee1508",
+   "Ee1509",
+   "Ee1510"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -31,6 +38,45 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "choice",
+   "kind": "loop",
+   "prompt": "她会不会在这里留下什么痕迹呢？",
+   "options": [
+    [
+     "休息室的地毯",
+     "",
+     ""
+    ],
+    [
+     "青叶的椅子",
+     "",
+     ""
+    ],
+    [
+     "化妆桌上的空瓶子",
+     "",
+     ""
+    ],
+    [
+     "试衣隔间",
+     "",
+     ""
+    ],
+    [
+     "衣物架后面",
+     "",
+     ""
+    ]
+   ],
+   "highlights": [
+    "痕迹"
+   ]
+  },
+  {
+   "k": "branch_open",
+   "option": "休息室的地毯"
   },
   {
    "k": "talk",
@@ -65,6 +111,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1506"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "虽然没有脚印，但上面沾了很多银色亮粉。",
@@ -87,6 +137,14 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1507"
+  },
+  {
+   "k": "branch_open",
+   "option": "青叶的椅子"
   },
   {
    "k": "talk",
@@ -145,12 +203,20 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "化妆桌上的空瓶子"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "嗯？这个空瓶里原本装的是什么？",
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1508"
   },
   {
    "k": "talk",
@@ -185,6 +251,10 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "试衣隔间"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "再往里走，还有一间试衣间？",
@@ -209,6 +279,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1509"
+  },
+  {
    "k": "talk",
    "speaker": "魔王",
    "text": "不过这里面空荡荡的，没有什么值得一提的线索。",
@@ -217,12 +291,20 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "衣物架后面"
+  },
+  {
    "k": "talk",
    "speaker": "魔王",
    "text": "衣服扔得到处都是……",
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1510"
   },
   {
    "k": "talk",
@@ -263,6 +345,13 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "merge",
+   "count": 5,
+   "forks": 1,
+   "silent": [],
+   "loop": true
   },
   {
    "k": "talk",

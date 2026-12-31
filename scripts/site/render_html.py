@@ -28,7 +28,34 @@ BACKLOG_OPEN = ('<div class="backlog-board"><div class="backlog-header">'
                 '<span class="backlog-close">✕</span></div>'
                 '<div class="backlog-body">')
 
-CHOICE_LABEL = {'major': '重大抉择', 'personality': '玩家抉择', 'phone': '通讯回复抉择'}
+CHOICE_LABEL = {
+    'major': '重大抉择',
+    'personality': '玩家抉择',
+    'phone': '通讯回复抉择',
+    'loop': '调查循环',
+}
+
+_FLAT_PIN_SVG = (
+    '<svg class="ev-pin" viewBox="0 0 16 16" aria-hidden="true">'
+    '<circle class="ev-pin-ring" cx="8" cy="8" r="6"/>'
+    '<circle class="ev-pin-core" cx="8" cy="8" r="2"/>'
+    '</svg>'
+)
+
+_VS_TRI_SVG = (
+    '<svg class="ev-vs-tri" viewBox="0 0 18 18" aria-hidden="true">'
+    '<path d="M5 3.6 L13.8 9 L5 14.4 Z" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>'
+    '</svg>'
+)
+
+
+def _highlight_prompt(prompt, highlights):
+    html = ruby_html(prompt)
+    for word in (highlights or ()):
+        if word:
+            escaped = escape(word)
+            html = html.replace(escaped, '<em>%s</em>' % escaped)
+    return html
 
 
 def _inline(s):
@@ -85,6 +112,8 @@ def choice_tag(b):
 
 def merge_tag(b):
     """merge beat → ▲ 标记文本（与 render_md 的三种形态一致）。"""
+    if b.get('loop'):
+        return '↩ 以上 %d 处调查到此结束，可返回案板继续查阅' % b['count']
     if b['forks'] > 1:
         return '▲ 以上 %d 层嵌套抉择的 %d 条分支台词，到此统一汇合' % (b['forks'], b['count'])
     if b['count'] == 1:
@@ -175,7 +204,7 @@ def _parse_choice_structure(beats):
     return choices, branches, merges
 
 
-def render_body(doc, branch_targets=None):
+def render_body(doc, branch_targets=None, jump_back=None, clue_board=None):
     """Render one PageDoc sidecar dict to the story-body HTML fragment.
 
     branch_targets: list (document order) of 重大抉择 groups; each group is a list of
@@ -199,6 +228,25 @@ def render_body(doc, branch_targets=None):
     # branch_targets is a list of per-major-choice target groups (document order);
     # within a group each target carries the option text it belongs to.
     major_choice_seq = [0]
+    clue_name_by_ev = {c['ev']: c['name'] for c in (clue_board or ()) if c.get('ev')}
+    pending_evs = []
+
+    def flush_evidence():
+        if not pending_evs:
+            return
+        seen = []
+        for ev in pending_evs:
+            if ev in clue_name_by_ev and ev not in seen:
+                seen.append(ev)
+        pending_evs.clear()
+        if not seen:
+            return
+        links = '、'.join(
+            '<button type="button" class="ev-got-link" data-ev="%s">%s</button>'
+            % (escape(ev), escape(clue_name_by_ev[ev]))
+            for ev in seen
+        )
+        out.append('<p class="ev-got-row"><span class="ev-got-mark" aria-hidden="true">▸</span>获得线索：%s</p>' % links)
 
     def close_active_branch():
         nonlocal active_branch
@@ -273,6 +321,10 @@ def render_body(doc, branch_targets=None):
 
     for b in beats:
         k = b['k']
+        if k == 'evidence':
+            pending_evs.append(b.get('ev') or '')
+            continue
+        flush_evidence()
         if k == 'talk':
             if b.get('sticker'):
                 out.append('<p class="line sticker"><b class="who">%s</b>'
@@ -355,7 +407,12 @@ def render_body(doc, branch_targets=None):
             close_active_branch()
             m_obj = next(merge_iter, None)
             mid_attr = f' id="{m_obj["merge_id"]}"' if m_obj else ''
-            out.append('<p class="merge"%s>%s</p>' % (mid_attr, escape(merge_tag(b))))
+            if b.get('loop') and m_obj and m_obj.get('parent_cid'):
+                parent_href = '#choice-%d' % m_obj['parent_cid']
+                out.append('<p class="merge"%s><a href="%s">%s</a></p>'
+                           % (mid_attr, parent_href, escape(merge_tag(b))))
+            else:
+                out.append('<p class="merge"%s>%s</p>' % (mid_attr, escape(merge_tag(b))))
             stats['marker'] += 1
             if b['silent']:
                 out.append('<p class="note">%s</p>'
@@ -364,7 +421,42 @@ def render_body(doc, branch_targets=None):
         elif k == 'choice':
             tag_content = choice_tag(b)
             is_major = b['kind'] == 'major'
+            is_spotlight = is_major and b.get('style') == 'spotlight'
+            is_loop = b['kind'] == 'loop'
             c_obj = next(choice_iter, None)
+            if is_loop:
+                cid_attr = f' id="{c_obj["choice_id"]}"' if c_obj else ''
+                c_branches = [br for br in c_obj['branches'] if not br.get('single_parent')] if c_obj else []
+                c_merge_id = c_obj.get('merge_id') if c_obj else None
+                slips = []
+                for pos, (t, _d, _ev) in enumerate(b['options'], 1):
+                    target_anchor = f'#{c_merge_id}' if c_merge_id else '#'
+                    clean_w = _clean_opt(t)
+                    for br in c_branches:
+                        clean_b = _clean_opt(br['opt_name'])
+                        if clean_w == clean_b or clean_w.startswith(clean_b) or clean_b.startswith(clean_w):
+                            target_anchor = f"#{br['bid']}"
+                            break
+                    slips.append(
+                        '<a class="opt-link ev-slip" href="%s" data-pos="%d">'
+                        '%s<span class="ev-slip-num">%02d</span>'
+                        '<span class="ev-slip-title">%s</span></a>'
+                        % (target_anchor, pos, _FLAT_PIN_SVG, pos, ruby_html(t))
+                    )
+                prompt_html = _highlight_prompt(b['prompt'], b.get('highlights'))
+                ribbon = (
+                    '<div class="ev-ribbon-wrap"><div class="ev-ribbon"><span>%s</span></div></div>'
+                    % prompt_html
+                ) if prompt_html else ''
+                out.append(
+                    '<section class="ev-board"%s aria-label="调查循环">'
+                    '<svg class="ev-threads" aria-hidden="true"></svg>'
+                    '<div class="ev-slips">%s</div>%s</section>'
+                    % (cid_attr, ''.join(slips), ribbon)
+                )
+                stats['marker'] += 1
+                stats['choice'] += 1
+                continue
             if b['kind'] == 'generic' and len(b['options']) == 1:
                 # 玩家回应：单选项通用回应渲染为聊天气泡（a bare marker has no
                 # lead-in; the prompt form carries the fixed first half of the
@@ -382,9 +474,13 @@ def render_body(doc, branch_targets=None):
                            % (id_attr, ''.join(resp_items)))
                 stats['choice'] += 1
                 continue
-            cls = 'choice major-choice' if is_major else 'choice'
-            cid_attr = f' id="{c_obj["choice_id"]}"' if c_obj else ''
-            out.append('<p class="%s"%s>%s</p>' % (cls, cid_attr, (ruby_html(tag_content) + ('：' + ruby_html(b['prompt']) if b['prompt'] else ''))))
+            if is_spotlight:
+                cid_attr = f' id="{c_obj["choice_id"]}"' if c_obj else ''
+                out.append('<div class="ev-vs-divider"%s>%s</div>' % (cid_attr, escape(tag_content)))
+            else:
+                cls = 'choice major-choice' if is_major else 'choice'
+                cid_attr = f' id="{c_obj["choice_id"]}"' if c_obj else ''
+                out.append('<p class="%s"%s>%s</p>' % (cls, cid_attr, (ruby_html(tag_content) + ('：' + ruby_html(b['prompt']) if b['prompt'] else ''))))
             stats['marker'] += 1
             c_targets = None
             if is_major:
@@ -397,7 +493,7 @@ def render_body(doc, branch_targets=None):
             c_branches = [br for br in c_obj['branches'] if not br.get('single_parent')] if c_obj else []
             c_merge_id = c_obj.get('merge_id') if c_obj else None
 
-            for t, d, ev in b['options']:
+            for opt_i, (t, d, ev) in enumerate(b['options']):
                 # badge follows the option by name: several options may share
                 # one branch level, so index-based matching cannot be right
                 tgt = None
@@ -434,7 +530,20 @@ def render_body(doc, branch_targets=None):
                     jump_badge = '<span class="opt-jump-badge is-merge">直接汇合 ↓</span>'
 
                 opt_text_html = '<div class="opt-main"><b>%s</b>%s</div>' % (ruby_html(t), ('：' + ruby_html(d) if d else ''))
-                if target_anchor:
+                if is_spotlight:
+                    side_cls = 'is-red' if opt_i == 0 else 'is-blue'
+                    halos = ('<span class="ev-vs-halo ev-vs-halo-a" aria-hidden="true"></span>'
+                             '<span class="ev-vs-halo ev-vs-halo-b" aria-hidden="true"></span>')
+                    if target_anchor:
+                        title_tip = '点击直接跳转至剧情汇合处' if 'is-merge' in jump_badge else '点击跳转至分支台词'
+                        item_inner = (
+                            f'{halos}<a class="opt-link ev-vs-link" href="{target_anchor}" title="{title_tip}">'
+                            f'{_VS_TRI_SVG}{opt_text_html}</a>{target_badge}'
+                        )
+                        opts.append(f'<li class="has-jump ev-vs-card {side_cls}">{item_inner}</li>')
+                    else:
+                        opts.append(f'<li class="ev-vs-card {side_cls}">{halos}<div class="ev-vs-link">{_VS_TRI_SVG}{opt_text_html}</div>{target_badge}</li>')
+                elif target_anchor:
                     title_tip = '点击直接跳转至剧情汇合处' if 'is-merge' in jump_badge else '点击跳转至分支台词'
                     item_inner = (
                         f'<a class="opt-link" href="{target_anchor}" title="{title_tip}">'
@@ -444,12 +553,19 @@ def render_body(doc, branch_targets=None):
                 else:
                     opts.append(f'<li>{opt_text_html}{target_badge}</li>')
 
-            opts_cls = 'options major-options' if is_major else 'options'
+            opts_cls = 'options major-options ev-vs-options' if is_spotlight else ('options major-options' if is_major else 'options')
             out.append('<ul class="%s">%s</ul>' % (opts_cls, ''.join(opts)))
             stats['choice'] += 1
 
     # ---- 正文结束：关闭 backlog 板（附录 h2 与 EOF 在 md2html 里输出相同）----
+    flush_evidence()
     close_active_branch()
+    if jump_back and jump_back.get('url'):
+        out.append(
+            '<div class="branch-open is-backtrack">自动回溯：返回 '
+            '<a href="%s"><b>%s</b> %s</a> 的重大抉择处重新选择</div>'
+            % (escape(jump_back['url']), escape(jump_back.get('code') or ''), escape(jump_back.get('title') or ''))
+        )
     out.append('</div></div>')
 
     # ---- 附录（当前唯一使用方：唱片散文）----

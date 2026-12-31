@@ -84,6 +84,7 @@ CSS_MANIFEST = [
     ('families/events/style.css', 6),
     ('families/events/style.css', 7),
     ('families/events/style.css', 8),
+    ('families/events/style.css', 9),
     ('families/characters/style.css', 1),
     ('families/characters/style.css', 2),
     ('families/characters/style.css', 3),

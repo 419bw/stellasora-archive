@@ -57,8 +57,14 @@ FORK_DEFS = {
     "SetPersonalityChoice": "personality",
     "SetChoiceBegin": "generic",
     "SetPhoneMsgChoiceBegin": "phone",
+    "LoopChoiceBegin": "loop",
 }
-FORK_CLOSE = {"ChoiceJumpTo": "jump", "ChoiceRollover": "roll", "ChoiceEnd": "end"}
+FORK_CLOSE = {
+    "ChoiceJumpTo": "jump",
+    "ChoiceRollover": "roll",
+    "ChoiceRollback": "roll",
+    "ChoiceEnd": "end",
+}
 
 
 def fork_options(kind, param, compiler):
@@ -67,24 +73,32 @@ def fork_options(kind, param, compiler):
     strings = [x for x in param if isinstance(x, str)]
 
     if kind == "major":
-        # Every option block starts at an AvgChoice_ prefab and runs until the next
-        # prefab: [title, desc(?), route marker(?), ..., jump EvId]. The EvId (E901,
-        # Eev5_01, ...) is the first E-prefixed string after the title; it joins with
-        # StoryCondition/ActivityStoryEvidence to tell which level the option leads to.
-        prefabs = [i for i, s in enumerate(strings) if s.startswith("AvgChoice_")]
+        # Fixed 7-slot stride per option starting at param[1]:
+        # [icon, flag, title, desc, ?, jump EvId, ?]. Older scripts populate
+        # icon ("AvgChoice_*") + title + desc; 20105+ leaves icon and title
+        # empty and puts the label in desc, so fall back cleanly.
         opts = []
-        for n, i in enumerate(prefabs):
-            seg = strings[i + 1:prefabs[n + 1] if n + 1 < len(prefabs) else len(strings)]
-            if not seg:
-                continue
-            title = compile_text(seg[0])
-            desc = compile_text(seg[1]) if len(seg) > 1 and not re.match(r'^[EC][A-Za-z0-9_]*$', seg[1]) else ""
-            ev = next((s for s in seg[1:] if re.match(r'^E[A-Za-z0-9_]+$', s)), "")
+        for start in (1, 8, 15):
+            if start + 6 >= len(param):
+                break
+            _icon, _flag, raw_title, raw_desc, _u1, raw_ev, _u2 = param[start:start + 7]
+            title = compile_text(raw_title) if isinstance(raw_title, str) and raw_title else ""
+            desc = compile_text(raw_desc) if isinstance(raw_desc, str) and raw_desc else ""
+            ev = raw_ev if isinstance(raw_ev, str) and re.match(r'^E[A-Za-z0-9_]+$', raw_ev) else ""
+            if not title and desc:
+                title, desc = desc, ""
             if title:
                 opts.append((title, desc, ev))
         prompt = next((compile_text(s) for s in reversed(strings)
                        if not s.startswith(("AvgChoice_", "avg_emoji")) and re.search(r'[？?]', s)), "")
         return prompt, opts
+
+    if kind == "loop":
+        # LoopChoiceBegin: [group, icons[], titles[], ..., prompt at slot 10]
+        raw_titles = slot(param, 2, [])
+        titles = [compile_text(t) for t in raw_titles if isinstance(t, str) and t]
+        prompt = compile_text(slot(param, 10, ''))
+        return prompt, [(t, "", "") for t in titles if t]
 
     if kind == "phone":
         options = [compiler.compile(slot(param, i), slot(param, i + 3)) for i in range(1, 4)]
@@ -155,10 +169,24 @@ def extract_beats(commands, resolver, compiler, diag=None, conditions=None, stem
             prompt, opts = fork_options(kind, param, compiler)
             opts = [(t, d, e) for t, d, e in opts if t]
             if opts:
-                beats.append({'k': 'choice', 'kind': kind, 'prompt': prompt, 'options': opts})
+                beat = {'k': 'choice', 'kind': kind, 'prompt': prompt, 'options': opts}
+                if kind == 'major':
+                    has_icon = any(
+                        isinstance(param[s], str) and param[s].startswith('AvgChoice_')
+                        for s in (1, 8, 15) if s < len(param)
+                    )
+                    if not has_icon:
+                        beat['style'] = 'spotlight'
+                elif kind == 'loop':
+                    raw_prompt = slot(param, 10, '')
+                    if isinstance(raw_prompt, str):
+                        hl = re.findall(r'<color=[^>]+>([^<>]+)</color>', raw_prompt)
+                        if hl:
+                            beat['highlights'] = hl
+                beats.append(beat)
                 last_marker = None
                 if kind != 'phone':
-                    stack.append({'group': head, 'titles': [t for t, _, _ in opts], 'cur': None, 'opened': set()})
+                    stack.append({'group': head, 'kind': kind, 'titles': [t for t, _, _ in opts], 'cur': None, 'opened': set()})
             continue
 
         closer = next((v for suffix, v in FORK_CLOSE.items() if cmd.endswith(suffix)), None)
@@ -175,7 +203,7 @@ def extract_beats(commands, resolver, compiler, diag=None, conditions=None, stem
                 else:
                     stack.remove(fr)
                     if fr['opened']:
-                        pending_close.append({'titles': fr['titles'], 'opened': fr['opened']})
+                        pending_close.append({'titles': fr['titles'], 'opened': fr['opened'], 'kind': fr.get('kind')})
                     last_marker = None
                     if not stack and pending_close:
                         total = sum(len(p['opened']) for p in pending_close)
@@ -184,7 +212,10 @@ def extract_beats(commands, resolver, compiler, diag=None, conditions=None, stem
                             for i, t in enumerate(p['titles'], 1):
                                 if i not in p['opened'] and t not in silent:
                                     silent.append(t)
-                        beats.append({'k': 'merge', 'count': total, 'forks': len(pending_close), 'silent': silent})
+                        merge_beat = {'k': 'merge', 'count': total, 'forks': len(pending_close), 'silent': silent}
+                        if len(pending_close) == 1 and pending_close[0].get('kind') == 'loop':
+                            merge_beat['loop'] = True
+                        beats.append(merge_beat)
                         pending_close = []
             elif diag is not None and 'PhoneMsg' not in cmd:
                 # 关闭指令的 group 找不到活跃帧：上游 Begin/End 错配（如 CG_126_03
@@ -249,6 +280,21 @@ def extract_beats(commands, resolver, compiler, diag=None, conditions=None, stem
                           'time': clean_text(time_),
                           'date': " ".join(x for x in (clean_text(month), clean_text(day)) if x),
                           'place': " ".join(x for x in (clean_text(region), clean_text(place)) if x)})
+
+        elif cmd == "GetEvidence":
+            if param and isinstance(param[0], str) and param[0]:
+                ev_id = param[0]
+                evs = meta.setdefault('evidences', [])
+                if ev_id not in evs:
+                    evs.append(ev_id)
+                beats.append({'k': 'evidence', 'ev': ev_id})
+
+        elif cmd == "JUMP_AVG_ID":
+            if param and isinstance(param[0], str) and param[0]:
+                meta['jump_back'] = {
+                    'stem': param[0],
+                    'idx': param[1] if len(param) > 1 else None,
+                }
 
         elif cmd == "SetIntro":
             s = [x if isinstance(x, str) else "" for x in param]

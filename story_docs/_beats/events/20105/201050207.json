@@ -12,7 +12,14 @@
  "meta": {
   "recap": "你与小禾一同搜查了观众席，\n找到了不少线索，\n可以在线索笔记中查看。",
   "episode": "第四话",
-  "title": "搜证！观众席间"
+  "title": "搜证！观众席间",
+  "evidences": [
+   "Ee1511",
+   "Ee1512",
+   "Ee1513",
+   "Ee1514",
+   "Ee1515"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -41,12 +48,55 @@
    "channel": "talk"
   },
   {
+   "k": "choice",
+   "kind": "loop",
+   "prompt": "该从观众席哪边开始搜查呢？",
+   "options": [
+    [
+     "观众席西北侧",
+     "",
+     ""
+    ],
+    [
+     "观众席东北侧",
+     "",
+     ""
+    ],
+    [
+     "观众席西南侧",
+     "",
+     ""
+    ],
+    [
+     "观众席东南侧",
+     "",
+     ""
+    ],
+    [
+     "观众席中央",
+     "",
+     ""
+    ]
+   ],
+   "highlights": [
+    "搜查"
+   ]
+  },
+  {
+   "k": "branch_open",
+   "option": "观众席西北侧"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "嗯？有张纸条……我看看——",
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1511"
   },
   {
    "k": "talk",
@@ -97,6 +147,10 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "观众席东北侧"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "哇，这附近有好多应援扇！简直就像真的演唱会一样！",
@@ -119,6 +173,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1512"
   },
   {
    "k": "talk",
@@ -185,6 +243,10 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "观众席西南侧"
+  },
+  {
    "k": "talk",
    "speaker": "？？？",
    "text": "喏……",
@@ -217,6 +279,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1513"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "我去看看……什么都没有哦～魔<r=BOSS></r>王，你该不会怕黑吧？",
@@ -239,6 +305,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "branch_open",
+   "option": "观众席东南侧"
   },
   {
    "k": "talk",
@@ -305,6 +375,10 @@
    "channel": "talk"
   },
   {
+   "k": "evidence",
+   "ev": "Ee1514"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "虽然有点不甘心，但还是不得不承认夏花的实力啊……魔<r=BOSS></r>王，这样一来就知道犯人发动袭击的位置了。",
@@ -321,12 +395,20 @@
    "channel": "talk"
   },
   {
+   "k": "branch_open",
+   "option": "观众席中央"
+  },
+  {
    "k": "talk",
    "speaker": "小禾",
    "text": "咦？观众席的地板上，好像有东西在发光？",
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1515"
   },
   {
    "k": "talk",
@@ -359,6 +441,13 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "merge",
+   "count": 5,
+   "forks": 1,
+   "silent": [],
+   "loop": true
   },
   {
    "k": "talk",

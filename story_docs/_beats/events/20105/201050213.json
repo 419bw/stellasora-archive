@@ -12,7 +12,11 @@
  "meta": {
   "recap": "你们商量后，决定让小禾假扮成你的样子作为诱饵做局，让凶手触碰到身为“侦探”的小禾，从而触发“影藏规则”后无法再对其他人下手，计划进展得很顺利，但是就在即将解开凶手身份时，意外再次发生……",
   "episode": "第八话",
-  "title": "玩偶服之下的秘密"
+  "title": "玩偶服之下的秘密",
+  "evidences": [
+   "Ee1527",
+   "Ee1519"
+  ]
  },
  "appendix": null,
  "beats": [
@@ -79,6 +83,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1527"
   },
   {
    "k": "talk",
@@ -696,6 +704,10 @@
    "thought": false,
    "sticker": false,
    "channel": "talk"
+  },
+  {
+   "k": "evidence",
+   "ev": "Ee1519"
   },
   {
    "k": "talk",

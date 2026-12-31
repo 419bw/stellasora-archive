@@ -408,5 +408,238 @@ JS = """(function() {
       }
     }
   })();
+
+  // 20105 族级组件：案板动态红线 + 已查印章
+  (function() {
+    var boards = [].slice.call(document.querySelectorAll('.ev-board'));
+    if (!boards.length) return;
+    var edges = [[1, 4], [4, 2], [2, 3], [4, 3], [4, 5]];
+    boards.forEach(function(board) {
+      var svg = board.querySelector('.ev-threads');
+      var slips = [].slice.call(board.querySelectorAll('.ev-slip'));
+      var key = 'ev-visited:' + location.pathname + '#' + (board.id || '0');
+      var visited = {};
+      try { visited = JSON.parse(sessionStorage.getItem(key) || '{}') || {}; } catch (e) {}
+
+      function applyVisited() {
+        slips.forEach(function(el) {
+          var pos = el.getAttribute('data-pos');
+          var done = Boolean(visited[pos]);
+          el.classList.toggle('is-done', done);
+          var stamp = el.querySelector('.ev-stamp');
+          if (done && !stamp) {
+            stamp = document.createElement('span');
+            stamp.className = 'ev-stamp';
+            stamp.textContent = '已查';
+            el.appendChild(stamp);
+          }
+        });
+      }
+
+      function draw() {
+        if (!svg) return;
+        var br = board.getBoundingClientRect();
+        var pts = {};
+        slips.forEach(function(el) {
+          var pin = el.querySelector('.ev-pin');
+          if (!pin) return;
+          var r = pin.getBoundingClientRect();
+          pts[el.getAttribute('data-pos')] = {
+            x: r.left + r.width / 2 - br.left,
+            y: r.top + r.height / 2 - br.top
+          };
+        });
+        svg.setAttribute('viewBox', '0 0 ' + br.width + ' ' + br.height);
+        var html = '';
+        edges.forEach(function(pair) {
+          var a = pts[pair[0]], b = pts[pair[1]];
+          if (a && b) {
+            html += '<line x1="' + a.x.toFixed(1) + '" y1="' + a.y.toFixed(1)
+              + '" x2="' + b.x.toFixed(1) + '" y2="' + b.y.toFixed(1)
+              + '" stroke="var(--ev-thread)" stroke-width="1.35" stroke-linecap="round"/>';
+          }
+        });
+        svg.innerHTML = html;
+      }
+
+      slips.forEach(function(el) {
+        el.addEventListener('click', function() {
+          visited[el.getAttribute('data-pos')] = 1;
+          try { sessionStorage.setItem(key, JSON.stringify(visited)); } catch (e) {}
+          applyVisited();
+        });
+      });
+
+      applyVisited();
+      requestAnimationFrame(draw);
+      window.addEventListener('resize', draw);
+    });
+  })();
+
+  // 20105 族级组件：线索一览模态框（滑动绿四角取景框 + 双向扫描揭秘动画）
+  (function() {
+    var dataEl = document.getElementById('evClueData');
+    var fab = document.getElementById('evClueFab');
+    var drawer = document.getElementById('evClueDrawer');
+    if (!dataEl || !fab || !drawer) return;
+    var clues = [];
+    try { clues = JSON.parse(dataEl.textContent || '[]'); } catch (e) { return; }
+    if (!clues.length) return;
+
+    var closeBtn = document.getElementById('evClueClose');
+    var tray = document.getElementById('evClueTray');
+    var pane = document.getElementById('evCluePane');
+    var inner = document.getElementById('evCluePaneInner');
+    var cEv = document.getElementById('evClueEv');
+    var cTitle = document.getElementById('evClueTitle');
+    var cDesc = document.getElementById('evClueDesc');
+    var cSrc = document.getElementById('evClueSrc');
+    var cModes = document.getElementById('evClueModes');
+
+    var cur = 0, mode = 'base', built = false;
+    var reticle = document.createElement('div');
+    reticle.className = 'ev-clue-reticle';
+
+    function moveReticle(instant) {
+      var active = tray.querySelector('.ev-clue-card[aria-current="true"]');
+      if (!active) return;
+      var pad = 4;
+      if (instant) reticle.classList.add('no-anim');
+      reticle.style.width = (active.offsetWidth + pad * 2) + 'px';
+      reticle.style.height = (active.offsetHeight + pad * 2) + 'px';
+      reticle.style.transform = 'translate3d(' + (active.offsetLeft - pad) + 'px,' + (active.offsetTop - pad) + 'px,0)';
+      reticle.style.opacity = '1';
+      if (instant) {
+        void reticle.offsetWidth;
+        reticle.classList.remove('no-anim');
+      }
+    }
+
+    function buildTray() {
+      if (built) return;
+      built = true;
+      tray.innerHTML = clues.map(function(c, i) {
+        var num = (i + 1 < 10 ? '0' : '') + (i + 1);
+        return '<button class="ev-clue-card" type="button" aria-current="' + (i === cur) + '" data-ci="' + i + '">'
+          + '<span class="ev-clue-card-num">' + num + '</span>'
+          + '<span class="ev-clue-card-name">' + escapeHtml(c.name) + '</span></button>';
+      }).join('');
+      tray.appendChild(reticle);
+      tray.querySelectorAll('[data-ci]').forEach(function(b) {
+        b.addEventListener('click', function() {
+          var next = parseInt(b.getAttribute('data-ci'), 10);
+          if (next === cur) return;
+          cur = next;
+          mode = 'base';
+          renderClue({ switchClue: true });
+        });
+      });
+    }
+
+    function refLink(label, ref) {
+      if (!ref || !ref.url) return '';
+      var t = [ref.code, ref.title].filter(Boolean).join(' ');
+      return '<span>' + escapeHtml(label) + '：<a href="' + escapeHtml(ref.url) + '">' + escapeHtml(t) + '</a></span>';
+    }
+
+    function renderClue(opts) {
+      opts = opts || {};
+      buildTray();
+      tray.querySelectorAll('[data-ci]').forEach(function(b) {
+        b.setAttribute('aria-current', String(parseInt(b.getAttribute('data-ci'), 10) === cur));
+      });
+      moveReticle(Boolean(opts.instant));
+
+      var it = clues[cur];
+      cEv.textContent = it.ev || '';
+      cTitle.textContent = it.name || '';
+      cSrc.innerHTML = refLink('获得', it.obtained) + refLink('揭秘', it.unlocked_in);
+      cModes.hidden = !it.unlock;
+      cModes.querySelectorAll('button').forEach(function(b) {
+        var m = b.getAttribute('data-clue-mode');
+        b.setAttribute('aria-pressed', String(m === mode));
+        b.onclick = function() {
+          if (m === mode) return;
+          mode = m;
+          renderClue({ scanMode: mode });
+        };
+      });
+
+      if (opts.switchClue) {
+        pane.scrollTop = 0;
+        inner.classList.remove('is-switching');
+        void inner.offsetWidth;
+        inner.classList.add('is-switching');
+      }
+
+      cDesc.innerHTML = '';
+      if (it.unlock && (opts.scanMode === 'unlock' || opts.scanMode === 'base')) {
+        var baseEl = document.createElement('div');
+        baseEl.className = 'ev-clue-layer-base';
+        baseEl.textContent = it.desc || '';
+        var unlockEl = document.createElement('div');
+        unlockEl.className = 'ev-clue-layer-unlock ' + (opts.scanMode === 'unlock' ? 'is-reveal' : 'is-conceal');
+        unlockEl.textContent = it.unlock;
+        var bar = document.createElement('div');
+        bar.className = 'ev-clue-scan-bar' + (opts.scanMode === 'base' ? ' is-up' : '');
+        cDesc.append(baseEl, unlockEl, bar);
+        bar.addEventListener('animationend', function() { bar.remove(); }, { once: true });
+        if (opts.scanMode === 'base') {
+          unlockEl.addEventListener('animationend', function() { unlockEl.remove(); }, { once: true });
+        }
+      } else {
+        var single = document.createElement('div');
+        single.className = 'ev-clue-layer-base';
+        single.textContent = (it.unlock && mode === 'unlock') ? it.unlock : (it.desc || '');
+        cDesc.appendChild(single);
+      }
+    }
+
+    function openModal(targetEv) {
+      var targetIdx = -1;
+      if (targetEv) {
+        for (var i = 0; i < clues.length; i++) {
+          if (clues[i].ev === targetEv) { targetIdx = i; break; }
+        }
+      }
+      var wasBuilt = built;
+      if (targetIdx >= 0) { cur = targetIdx; mode = 'base'; }
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      fab.setAttribute('aria-expanded', 'true');
+      renderClue({ instant: !wasBuilt || targetIdx >= 0, switchClue: targetIdx >= 0 && wasBuilt });
+      requestAnimationFrame(function() {
+        moveReticle(!wasBuilt || targetIdx >= 0);
+        if (targetIdx >= 0) {
+          var active = tray.querySelector('.ev-clue-card[aria-current="true"]');
+          if (active && typeof active.scrollIntoView === 'function') {
+            active.scrollIntoView({ block: 'nearest' });
+          }
+        }
+      });
+    }
+    function closeModal() {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      fab.setAttribute('aria-expanded', 'false');
+    }
+
+    fab.addEventListener('click', function() {
+      if (drawer.classList.contains('is-open')) closeModal(); else openModal();
+    });
+    document.addEventListener('click', function(e) {
+      var btn = e.target.closest('.ev-got-link[data-ev]');
+      if (!btn) return;
+      openModal(btn.getAttribute('data-ev'));
+    });
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    drawer.addEventListener('click', function(e) { if (e.target === drawer) closeModal(); });
+    window.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape' && drawer.classList.contains('is-open')) closeModal();
+    });
+    window.addEventListener('resize', function() {
+      if (drawer.classList.contains('is-open')) moveReticle(true);
+    });
+  })();
 })();
 """
