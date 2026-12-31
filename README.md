@@ -99,8 +99,8 @@ python tests/story/validate_site.py
 
 ## 最近更新记录
 
-### 2026-12-31
-- feat(events): adapt 20105 detective board, spotlight choice, and clue drawer
+### 2027-01-01
+- 上游数据与剧本文案修正
 
 ---
 
