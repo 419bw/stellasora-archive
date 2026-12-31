@@ -848,7 +848,7 @@ ACT_COND = table('ActivityStoryCondition')
 ACT_EVID = table('ActivityStoryEvidence')
 COND_BY_EV = {}
 for _row in STORY_COND.values():
-    for _ev in (_row.get('EvIds_a') or []) + (_row.get('EvIds_b') or []):
+    for _ev in (_row.get('EvIdsA') or []) + (_row.get('EvIdsB') or []):
         COND_BY_EV.setdefault(str(_ev), _row)
 STORY_ROW_BY_COND = {}
 for _row in STORY.values():
@@ -862,7 +862,7 @@ for _n in nodes.values():
 events_page_by_id = {str(p['id']): p for p in pages if p['family'] == 'events'}
 act_children = collections.defaultdict(list)
 for _lid, _row in ACT_COND.items():
-    for _par in (_row.get('ActivityStoryId_a') or []) + (_row.get('ActivityStoryId_b') or []):
+    for _par in (_row.get('ActivityStoryIdA') or []) + (_row.get('ActivityStoryIdB') or []):
         act_children[str(_par)].append(str(_lid))
 
 
@@ -930,7 +930,7 @@ def resolve_main_badge(stem, ev):
     row = COND_BY_EV.get(ev)
     if not row:
         return None
-    parents = (row.get('StoryId_a') or []) + (row.get('StoryId_b') or [])
+    parents = (row.get('StoryIdA') or []) + (row.get('StoryIdB') or [])
     if stem not in parents:
         return None
     child = STORY_ROW_BY_COND.get(row.get('ConditionId'))
@@ -950,7 +950,7 @@ def resolve_act_badge(p, ev):
         if row.get('EvId') != ev:
             continue
         cond = ACT_COND.get(str(level_id), {})
-        pars = (cond.get('ActivityStoryId_a') or []) + (cond.get('ActivityStoryId_b') or [])
+        pars = (cond.get('ActivityStoryIdA') or []) + (cond.get('ActivityStoryIdB') or [])
         if cur_id in [str(x) for x in pars]:
             want = events_page_by_id.get(str(level_id))
             break
@@ -1029,6 +1029,73 @@ for x in L_errs[:8]:
 hard(not L_errs, 'L 分支走向角标违例：%d 处' % len(L_errs))
 
 # L2 分支角标植入变异已拆到 mutation_site.py。
+
+
+# ============================================================ L3  活动 DAG：上游两处表示互证 + 站点导航核对
+print()
+print("=" * 66)
+print("L3 活动 DAG == 上游两处独立表示（条件表 / 关卡表 ParentStoryId）")
+print("=" * 66)
+ACT_LEVELS = table('ActivityStory')
+ACT_LEVEL_IDS = {str(r.get('Id')) for r in ACT_LEVELS.values() if r.get('Id') is not None}
+_story_to_level = {r.get('StoryId'): str(r.get('Id'))
+                   for r in ACT_LEVELS.values() if r.get('StoryId')}
+
+# 同一张活动拓扑在上游有两处独立表示：条件表（关卡 Id）与关卡表的
+# ParentStoryId（StoryId）。两处字段名不同、表也不同，任一处因上游改名
+# 而读空都会在这里现形——这是「只拿上游值」的互证，不复刻站点实现的取法。
+_cond_edges = set()
+for _lid, _row in ACT_COND.items():
+    for _par in (_row.get('ActivityStoryIdA') or []) + (_row.get('ActivityStoryIdB') or []):
+        _cond_edges.add((str(_par), str(_lid)))
+_parent_edges = set()
+for _r in ACT_LEVELS.values():
+    for _ps in (_r.get('ParentStoryId') or []):
+        _pl = _story_to_level.get(_ps)
+        if _pl:
+            _parent_edges.add((_pl, str(_r.get('Id'))))
+# 条件表里指向 ActivityStory 未列出的关卡的边（战斗关卡行）不参与对账
+_cond_edges_in_act = {e for e in _cond_edges if e[1] in ACT_LEVEL_IDS}
+L3a = sorted(_cond_edges_in_act ^ _parent_edges)
+print('条件表边 %d 条 / 关卡表 ParentStoryId 边 %d 条 / 分歧 %d 条'
+      % (len(_cond_edges_in_act), len(_parent_edges), len(L3a)))
+for e in L3a[:8]:
+    print('   ~', e)
+hard(not L3a, 'L3 上游两处活动拓扑不一致：%d 条' % len(L3a))
+
+# 站点渲染的「上一关/下一关」必须等于上游父/子边：只看上游真值，不看实现怎么取。
+_events_ids = {str(p['id']) for p in published if p['family'] == 'events'}
+_events_ids |= {u.rsplit('/', 1)[-1][:-5] for u in activity_battle_pages}
+_prev_of, _next_of = collections.defaultdict(set), collections.defaultdict(set)
+for _par, _child in (_cond_edges_in_act | _parent_edges):
+    if _par in _events_ids and _child in _events_ids:
+        _prev_of[_child].add(_par)
+        _next_of[_par].add(_child)
+NAV_PREV_RE = re.compile(r'<div class="story-nav-prev">(.*?)(?=<div class="story-nav-|</nav>)', re.S)
+# 分支页把「后续分支路线」渲染成 story-nav-branches（不是 story-nav-next），
+# 两者都是「下一关」的呈现，故一并计入。
+NAV_NEXT_RE = re.compile(r'<div class="story-nav-(?:next|branches)">(.*?)(?=<div class="story-nav-|</nav>)', re.S)
+L3b = []
+for _p in published:
+    if _p['family'] != 'events' or not _p.get('page'):
+        continue
+    _hp = os.path.join(SITE, *_p['page'].split('/'))
+    if not os.path.exists(_hp):
+        continue
+    _html = open(_hp, encoding='utf-8').read()
+    _m1, _m2 = NAV_PREV_RE.search(_html), NAV_NEXT_RE.search(_html)
+    _got_prev = set(re.findall(r'/(\d+)\.html', _m1.group(1))) if _m1 else set()
+    _got_next = set(re.findall(r'/(\d+)\.html', _m2.group(1))) if _m2 else set()
+    _pid = str(_p['id'])
+    if _got_prev != _prev_of.get(_pid, set()):
+        L3b.append((_p['page'], '上一关集合不符', sorted(_got_prev), sorted(_prev_of.get(_pid, set()))))
+    if _got_next != _next_of.get(_pid, set()):
+        L3b.append((_p['page'], '下一关集合不符', sorted(_got_next), sorted(_next_of.get(_pid, set()))))
+print('活动页 %d 个   导航与上游边不符 %d 处'
+      % (len([p for p in published if p['family'] == 'events']), len(L3b)))
+for x in L3b[:8]:
+    print('   ~', x)
+hard(not L3b, 'L3 活动导航与上游父/子边不符：%d 处' % len(L3b))
 
 
 # ============================================================ M  页内锚点完整性 & 玩家回应气泡

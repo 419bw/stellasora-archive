@@ -32,6 +32,11 @@ from site_js import JS
 import graph_layout
 import release_gate
 from pipeline.diagnostics import warn  # noqa: E402
+from pipeline.upstream_fields import parent_level_ids  # noqa: E402
+# 条件表字段名只有一处声明：上游改名时改 conditions.py 一处，站点侧跟着走，
+# 不会出现「剧情侧改了、站点侧还按旧名取值」的半改状态。
+from pipeline.conditions import (ALL_STORY_FIELD, ANY_STORY_FIELD,  # noqa: E402
+                                ALL_EVID_FIELD, ANY_EVID_FIELD)
 
 # Phase D1：模板层按主题拆包（原 site_templates.py 单文件 915 行 → theme/ + families/）。
 from registry import FAMILIES, FAMILY_NAME, SITE_BASE, slug_of  # noqa: E402
@@ -99,6 +104,7 @@ def load_activity_battle_pages(sec_pages):
     cond_file = os.path.join(ROOT, 'data', 'StellaSoraData', 'CN', 'bin', 'ActivityStoryCondition.json')
 
     bin_act = json.load(open(bin_act_file, encoding='utf-8'))
+    act_level_ids = {str(k) for k in bin_act}
     lang_act = json.load(open(lang_act_file, encoding='utf-8'))
     cond_data = json.load(open(cond_file, encoding='utf-8')) if os.path.exists(cond_file) else {}
 
@@ -115,7 +121,7 @@ def load_activity_battle_pages(sec_pages):
         aim = lang_act.get(b.get('Aim'), '')
         grp_label = act_groups.get(cid, '活动剧情')
         c = cond_data.get(str(sid), {})
-        pars = (c.get('ActivityStoryId_a') or []) + (c.get('ActivityStoryId_b') or [])
+        pars = parent_level_ids(c, act_level_ids)
 
         parent_titles = []
         for pid in pars:
@@ -224,10 +230,10 @@ def build_navigation_index(pages, chapters, act_battle_pages=None):
                         entry = story_cond_by_cond.get(ch.get('condition'))
                         if not entry:
                             continue
-                        parents = (entry.get('StoryId_a') or []) + (entry.get('StoryId_b') or [])
+                        parents = (entry.get(ALL_STORY_FIELD) or []) + (entry.get(ANY_STORY_FIELD) or [])
                         if n['story_id'] not in parents:
                             continue
-                        evs = (entry.get('EvIds_a') or []) + (entry.get('EvIds_b') or [])
+                        evs = (entry.get(ALL_EVID_FIELD) or []) + (entry.get(ANY_EVID_FIELD) or [])
                         for ev in evs:
                             ev_to_child.setdefault(ev, ch)
                     groups = []
@@ -287,6 +293,9 @@ def build_navigation_index(pages, chapters, act_battle_pages=None):
     evid_file = os.path.join(ROOT, 'data', 'StellaSoraData', 'CN', 'bin', 'ActivityStoryEvidence.json')
     evid_data = json.load(open(evid_file, encoding='utf-8')) if os.path.exists(evid_file) else {}
     act_evidence = {str(k): (row.get('EvId') or '') for k, row in evid_data.items()}
+    act_bin_file = os.path.join(ROOT, 'data', 'StellaSoraData', 'CN', 'bin', 'ActivityStory.json')
+    act_data = json.load(open(act_bin_file, encoding='utf-8')) if os.path.exists(act_bin_file) else {}
+    act_level_ids = {str(k) for k in act_data}
 
     all_event_pages = [p for p in pages if p['family'] == 'events'] + act_battle_pages
     by_act = collections.defaultdict(list)
@@ -301,7 +310,7 @@ def build_navigation_index(pages, chapters, act_battle_pages=None):
         act_children = collections.defaultdict(list)
         for p in act_pages:
             c = cond_data.get(str(p['id']), {})
-            pars = (c.get('ActivityStoryId_a') or []) + (c.get('ActivityStoryId_b') or [])
+            pars = parent_level_ids(c, act_level_ids)
             for par_id in pars:
                 if par_id in act_page_map:
                     act_parents[p['id']].append(par_id)
@@ -482,6 +491,9 @@ def main():
     #     (including battle stages; 声明见 families/events/templates.BRANCHING_ACTS)
     cond_file = os.path.join(ROOT, "data", "StellaSoraData", "CN", "bin", "ActivityStoryCondition.json")
     cond_data = json.load(open(cond_file, encoding="utf-8")) if os.path.exists(cond_file) else {}
+    act_bin_file = os.path.join(ROOT, "data", "StellaSoraData", "CN", "bin", "ActivityStory.json")
+    act_data = json.load(open(act_bin_file, encoding="utf-8")) if os.path.exists(act_bin_file) else {}
+    act_level_ids = {str(k) for k in act_data}
     all_event_pages = [p for p in pages if p['family'] == 'events'] + act_battle_pages
 
     for b_act in BRANCHING_ACTS:
@@ -494,7 +506,9 @@ def main():
         act_nodes = []
         for p in act_all:
             c = cond_data.get(str(p["id"]), {})
-            parents = [str(x) for x in (c.get("ActivityStoryId_a") or []) + (c.get("ActivityStoryId_b") or [])]
+            # 拓扑图的节点 story_id 是字符串，父节点也得是字符串才能在
+            # graph_layout.by_sid 里对上（那边按 story_id 建索引）
+            parents = [str(x) for x in parent_level_ids(c, act_level_ids)]
             code = p["code"]
             act_nodes.append({
                 "sid": p["id"],

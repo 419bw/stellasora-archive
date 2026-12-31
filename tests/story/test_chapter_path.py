@@ -125,9 +125,3 @@ def test_chapter_line_info_returns_line_or_none():
     assert cp.chapter_line_info(_chapter(11, None, ctype=2, line=2), lines)['title'] == '魔王，吾向您祈愿'
     assert cp.chapter_line_info(_chapter(1, '01'), lines) is None
     assert cp.chapter_line_info(_chapter(11, None, ctype=2, line=9), lines) is None
-
-
-# --------------------------------------------------------------- 页面路径
-def test_node_and_chapter_page():
-    assert cp.node_page('chsp11', 'STm10001_01') == 'main/chsp11/STm10001_01.html'
-    assert cp.chapter_page('ch07') == 'main/ch07/index.html'

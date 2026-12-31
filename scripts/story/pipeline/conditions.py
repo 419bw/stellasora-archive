@@ -11,6 +11,17 @@ from pathlib import Path
 
 from . import markup
 from .diagnostics import Diagnostics
+from .upstream_fields import ids_matching_union
+
+# StoryCondition 的「全部(MUST)还是任一(ONE-OF)」语义只写在字段名上：官方客户端
+# （ss_lua AvgData:IsUnlock）按 *_a=MUST、*_b=ONE-OF 读，数据本身没有该信息——
+# 按拓扑反推在 C07_17（三个并列结局却要求全读）上会说反。故语义字段名集中声明
+# 在此；上游 2026-12-31 把下划线改成驼峰，这里跟着改名。
+# tests/story/test_upstream_fields.py 断言这些名字仍存在于上游表，上游再改名即报红。
+ALL_STORY_FIELD = 'StoryIdA'
+ANY_STORY_FIELD = 'StoryIdB'
+ALL_EVID_FIELD = 'EvIdsA'
+ANY_EVID_FIELD = 'EvIdsB'
 
 
 class ConditionCatalog:
@@ -26,6 +37,9 @@ class ConditionCatalog:
         self.unlocks = self._index(tables['StoryCondition'], 'ConditionId', 'StoryCondition')
         self.evidence = self._index(tables['StoryEvidence'], 'EvId', 'StoryEvidence')
         self.evidence_sources = None
+        # 值识别用的全集：判断一行里的某个列表是「已读剧情」还是「线索」
+        self.story_ids = set(self.stories)
+        self.evidence_ids = set(self.evidence)
 
     @classmethod
     def load(cls, bin_dir, lang_dir, commands, compiler, diagnostics=None):
@@ -81,8 +95,35 @@ class ConditionCatalog:
                                  key=('unlock', str(ident)), ident=str(ident))
             return '解锁条件 %s 成立' % ident
         parts = []
-        for field, prefix, join in (('StoryId_a', '已阅读', '、'),
-                                     ('StoryId_b', '已阅读以下任一剧情：', '、')):
+        # 值识别出的剧情列表与「按名字取到的」对账：上游改名（或我们写错名字）时，
+        # 按名字取到的会空掉、标签退化成「条件始终成立」。此处当场登记，让构建
+        # 报出来，而不是静默降级。
+        # 判据取「差额」而非「不等」：按名字多出来的未知 id 另有
+        # condition_story_unknown 登记，不在这里重复报。
+        by_value = ids_matching_union(row, self.story_ids)
+        named_all = row.get(ALL_STORY_FIELD)
+        named_any = row.get(ANY_STORY_FIELD)
+        named = list(named_all or []) + list(named_any or [])
+        missing = [x for x in by_value if x not in named]
+        if missing:
+            self.diagnostics.add('upstream_field_renamed',
+                                 key=('StoryCondition', str(ident)),
+                                 table='StoryCondition', row_id=ident,
+                                 named=list(named), by_value=list(by_value),
+                                 missing=missing)
+        # 线索列表同理：客户端会读 EvIdsB，但上游至今没填过它——若哪天填了
+        # 而字段名又不同，这里当场报出，不会等到标签退化成裸 EvId 才发现。
+        by_value_ev = ids_matching_union(row, self.evidence_ids)
+        named_ev = list(row.get(ALL_EVID_FIELD) or []) + list(row.get(ANY_EVID_FIELD) or [])
+        missing_ev = [x for x in by_value_ev if x not in named_ev]
+        if missing_ev:
+            self.diagnostics.add('upstream_field_renamed',
+                                 key=('StoryCondition', str(ident), 'evidence'),
+                                 table='StoryCondition', row_id=ident,
+                                 named=named_ev, by_value=list(by_value_ev),
+                                 missing=missing_ev)
+        for field, prefix, join in ((ALL_STORY_FIELD, '已阅读', '、'),
+                                     (ANY_STORY_FIELD, '已阅读以下任一剧情：', '、')):
             values = row.get(field)
             if not isinstance(values, list):
                 if values:
@@ -92,13 +133,13 @@ class ConditionCatalog:
                 continue
             if values:
                 parts.append(prefix + join.join(self.story(s) for s in values))
-        for field, join in (('EvIds_a', '，且'), ('EvIds_b', '，或')):
+        for field, join in ((ALL_EVID_FIELD, '，且'), (ANY_EVID_FIELD, '，或')):
             values = row.get(field)
             if not isinstance(values, list) or not values:
                 continue
             requirements = [self.evidence_condition(e) for e in values]
             if all(kind == 'read' for kind, _value in requirements):
-                prefix = '已阅读' if field == 'EvIds_a' else '已阅读以下任一剧情：'
+                prefix = '已阅读' if field == ALL_EVID_FIELD else '已阅读以下任一剧情：'
                 parts.append(prefix + '、'.join(value for _kind, value in requirements))
             else:
                 parts.append(join.join(value for _kind, value in requirements))

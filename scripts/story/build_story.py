@@ -44,6 +44,7 @@ from pipeline.text_rules import clean_text  # noqa: E402
 # 表懒加载 + 共享服务一次构造注入（import 无副作用；族取数经 ctx）。
 from context import (DataContext, ScopedDataContext, UndeclaredTableError,  # noqa: E402
                      SHARED_NEEDS, lang_of)
+from pipeline.diagnostics import assert_no_field_drift  # noqa: E402
 from families import FAMILY_ORDER, FAMILY_LABELS  # noqa: E402
 import aggregate  # noqa: E402
 import sink as sink_mod  # noqa: E402
@@ -109,6 +110,10 @@ def main():
     print("诊断侧车 _diagnostics.json：%s"
           % (' '.join('%s=%s' % kv for kv in sorted(ctx.diag.nonzero().items()))
              or '本次构建无任何兜底触发'))
+    # 上游字段名与本仓库声明对不上 → 这批条件标签是错的，产物不能发出去。
+    # 在这里停线：auto_sync 以 check=True 跑 build，同步、提交、部署一起停，
+    # 等人改 pipeline/conditions.py 的字段声明，而不是把降级内容推上线。
+    assert_no_field_drift(ctx.diag)
     print("Wrote %s" % OUT)
 
 

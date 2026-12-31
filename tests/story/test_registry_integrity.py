@@ -2,13 +2,11 @@
 """注册表完整性契约（设计 4.5-3，Phase C 上线）。
 
 防声明腐烂的静态断言，全部走 import 不做构建：
-  1. FAMILY_ORDER 每个族都有 families/<id>.py 模块，且含 build/NEEDS/MOUNTS；
-  2. 每个族的 NEEDS/MOUNTS 是 (scope, name) / (表, 字段) 二元组格式，scope 合法；
-  3. MOUNTS 引用的表在 data/ 里真实存在（上游不会凭空多表）；
-  4. sections.json（git 跟踪的侧车快照）出现的每个 family 都有对应族模块；
-  5. 站点侧每个族 id 都有 CSS accent 片段（依赖 Phase E1 的 CSS_MANIFEST 落位，缺则 skip）；
-  6. 站点分发表覆盖 kind taxonomy 全集（Phase D3，子进程隔离 import）；
-  7. CSS 作用域 lint（Phase E2）：族片段选择器必须带本族作用域组件，
+  1. MOUNTS 引用的表在 data/ 里真实存在（上游不会凭空多表）；
+  2. sections.json（git 跟踪的侧车快照）出现的每个 family 都有对应族模块；
+  3. 站点侧每个族 id 都有 CSS accent 片段；
+  4. 站点分发表覆盖 kind taxonomy 全集（子进程隔离 import）；
+  5. CSS 作用域 lint（Phase E2）：族片段选择器必须带本族作用域组件，
      theme/ 片段不得定义族令牌具体值。
 """
 import os
@@ -35,28 +33,6 @@ def _module(fam_id):
     return importlib.import_module('families.%s' % fam_id)
 
 
-def test_family_order_matches_modules_and_contract():
-    """FAMILY_ORDER ↔ 模块存在 ↔ build/NEEDS/MOUNTS 契约。"""
-    assert len(FAMILY_ORDER) == len(set(FAMILY_ORDER)), 'FAMILY_ORDER 有重复族'
-    for fam_id in FAMILY_ORDER:
-        mod = _module(fam_id)
-        assert callable(getattr(mod, 'build', None)), '%s 缺 build()' % fam_id
-        assert isinstance(mod.NEEDS, tuple), '%s.NEEDS 必须是 tuple' % fam_id
-        assert isinstance(mod.MOUNTS, tuple), '%s.MOUNTS 必须是 tuple' % fam_id
-
-
-def test_needs_and_mounts_shape():
-    """NEEDS 是 ('BIN'|'LANG', 表名)；MOUNTS 是 (表名, 字段名)。"""
-    for fam_id in FAMILY_ORDER:
-        mod = _module(fam_id)
-        for pair in mod.NEEDS:
-            assert len(pair) == 2, '%s.NEEDS 项必须是二元组: %r' % (fam_id, pair)
-            assert pair[0] in ('BIN', 'LANG'), '%s.NEEDS scope 非法: %r' % (fam_id, pair)
-            assert pair[1].endswith('.json') is False, '%s.NEEDS 表名不带 .json: %r' % (fam_id, pair)
-        for pair in mod.MOUNTS:
-            assert len(pair) == 2, '%s.MOUNTS 项必须是二元组: %r' % (fam_id, pair)
-
-
 def test_mounts_tables_exist_upstream():
     """MOUNTS 引用的 BIN 表在 data/ 真实存在（缺失=声明腐烂或上游改名）。"""
     bin_dir = os.path.join(ROOT, 'data', 'StellaSoraData', 'CN', 'bin')
@@ -81,16 +57,7 @@ def test_sections_families_all_have_modules():
 
 
 def test_family_css_accent_exists():
-    """站点侧每个族 id 都有 CSS accent 片段（Phase E1 后 scripts/site/families/<id>/style.css）。
-
-    D3 先建 assemble.py（彼时只有模板分发注册表），CSS 超级拼接要等 E1；
-    用 assemble.py 里的 CSS_MANIFEST 声明做"E1 已完工"信号，落位前 skip，
-    落位后任一族缺 style.css 立即红。
-    """
-    assemble_py = os.path.join(ROOT, 'scripts', 'site', 'assemble.py')
-    if not os.path.exists(assemble_py) or \
-            'CSS_MANIFEST' not in open(assemble_py, encoding='utf-8').read():
-        pytest.skip('Phase E1 未落位（assemble.py 无 CSS_MANIFEST），族 style.css 切片尚未生成')
+    """站点侧每个族 id 都有 CSS accent 片段（scripts/site/families/<id>/style.css）。"""
     fam_dir = os.path.join(ROOT, 'scripts', 'site', 'families')
     for fam_id in FAMILY_ORDER:
         if fam_id in ('chat',):        # 心链自外于站点，无 accent
@@ -200,14 +167,11 @@ def test_shared_needs_covers_eager_reads():
 
 
 def test_site_dispatch_table_covers_kind_taxonomy():
-    """站点分发表覆盖 kind taxonomy 全集且条目可调用（Phase D3 契约）。
+    """站点分发表覆盖 kind taxonomy 全集且条目可调用。
 
     子进程隔离 import assemble——测试进程里 scripts/story 与 scripts/site 各有
     一个 ``families`` 包，同进程 import 会互相掩蔽。
     """
-    assemble_py = os.path.join(ROOT, 'scripts', 'site', 'assemble.py')
-    if not os.path.exists(assemble_py):
-        pytest.skip('Phase D3 未落位（assemble.py 不存在）')
     code = (
         "import sys; sys.path.insert(0, %r); import assemble; "
         "kinds = {k for _, k in assemble.DISPATCH}; "

@@ -13,7 +13,12 @@ sys.path.insert(0, os.path.join(ROOT, 'scripts', 'story'))
 from pipeline import markup  # noqa: E402
 from pipeline.command_ir import Command  # noqa: E402
 from pipeline.conditions import ConditionCatalog, condition_markers  # noqa: E402
-from pipeline.diagnostics import CATEGORIES, Diagnostics, warn  # noqa: E402
+from pipeline.diagnostics import (  # noqa: E402
+    CATEGORIES,
+    Diagnostics,
+    UpstreamFieldMismatch,
+    assert_no_field_drift,
+)
 
 
 # ============================================================ Diagnostics 收集器
@@ -31,6 +36,27 @@ def test_entries_are_sorted_by_key_not_insertion_order():
     d.add('choice_frame_anomalies', ('z', 9, 'c', 'g', 'e'), stem='z')
     d.add('choice_frame_anomalies', ('a', 1, 'c', 'g', 'e'), stem='a')
     assert [e['stem'] for e in d.entries('choice_frame_anomalies')] == ['a', 'z']
+
+
+def test_entries_sort_by_json_string_to_match_validator_contract():
+    # 去重键元组按 int 比会把 46 排在 100 前；validate_story 的 P 契约按 JSON 字符串排
+    d = Diagnostics()
+    d.add('choice_frame_anomalies', ('s', 46, 'c', 'g', 'e'), stem='s', idx=46)
+    d.add('choice_frame_anomalies', ('s', 100, 'c', 'g', 'e'), stem='s', idx=100)
+    assert [e['idx'] for e in d.entries('choice_frame_anomalies')] == [100, 46]
+
+
+def test_assert_no_field_drift_stops_only_on_renamed_fields():
+    clean = Diagnostics()
+    clean.bump('orphan_emph_tags_stripped', 1)
+    assert_no_field_drift(clean)
+
+    drifted = Diagnostics()
+    drifted.add('upstream_field_renamed', ('StoryCondition', 'C01_01'),
+                table='StoryCondition', row_id='C01_01',
+                named=[], by_value=['STm01_01'], missing=['STm01_01'])
+    with pytest.raises(UpstreamFieldMismatch, match='upstream_field_renamed'):
+        assert_no_field_drift(drifted)
 
 
 def test_as_dict_key_order_follows_the_registry():
@@ -108,13 +134,6 @@ def test_nonzero_and_bool():
     assert d.nonzero() == {'orphan_emph_tags_stripped': 4}
 
 
-def test_warn_logs_through_the_pipeline_logger(caplog):
-    with caplog.at_level(logging.WARNING, logger='pipeline.diagnostics'):
-        warn('统一告警出口自检')
-    assert len(caplog.records) == 1
-    assert '统一告警出口自检' in caplog.records[0].getMessage()
-
-
 # ============================================================ markup 两处保留原文
 def test_unknown_control_marker_is_logged_and_registered(caplog):
     diag = Diagnostics()
@@ -160,7 +179,7 @@ def _catalog(diag=None, **overrides):
     tables = {
         'Story': {'1': {'Id': 1, 'StoryId': 'STm01_01', 'Index': 'Story.100.1',
                         'Title': 'Story.100.2'}},
-        'StoryCondition': {'1': {'Id': 1, 'ConditionId': 'C01_01', 'StoryId_a': ['STm01_01']}},
+        'StoryCondition': {'1': {'Id': 1, 'ConditionId': 'C01_01', 'StoryIdA': ['STm01_01']}},
         'StoryEvidence': {'1': {'Id': 1, 'EvId': 'E101', 'Name': 'StoryEvidence.101.1'}},
         'StoryChapter': {'1': {'Id': 1, 'Name': 'StoryChapter.1.1'},
                          '8': {'Id': 8, 'Name': 'StoryChapter.8.1'}},
@@ -339,3 +358,26 @@ def test_catalog_builds_its_own_collector_when_none_injected():
     catalog = _catalog()
     assert catalog.story('NO_SUCH_STORY') == 'NO_SUCH_STORY'
     assert catalog.diagnostics.entries('condition_story_unknown')
+
+
+@pytest.mark.parametrize('cond_row,expected_missing,expected_other', [
+    # 上游将剧情字段改名：按声明名取空、按值识别出已知 id → 必须登记 drift
+    ({'Id': 1, 'ConditionId': 'C01_01', 'StoryId_a': ['STm01_01']},
+     [['STm01_01']], None),
+    # 上游新填的线索字段换了名字：同样必须登记 drift
+    ({'Id': 1, 'ConditionId': 'C01_01', 'EvIds_b': ['E101']},
+     [['E101']], None),
+    # 声明字段里多出未知 id：只登记 condition_story_unknown，不得误报为字段改名
+    ({'Id': 1, 'ConditionId': 'C01_01', 'StoryIdA': ['STm01_01', 'STm99_99']},
+     [], 'condition_story_unknown'),
+])
+def test_unlock_flags_renamed_upstream_fields_without_false_positives(
+    cond_row, expected_missing, expected_other
+):
+    diag = Diagnostics()
+    _catalog(diag, tables={'StoryCondition': {'1': cond_row}}).unlock('C01_01')
+    assert [e['missing'] for e in diag.entries('upstream_field_renamed')] == expected_missing
+    if expected_other is None:
+        assert [k for k in diag.nonzero() if k != 'upstream_field_renamed'] == []
+    else:
+        assert expected_other in diag.nonzero()

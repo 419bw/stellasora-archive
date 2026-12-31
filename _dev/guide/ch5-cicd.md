@@ -14,6 +14,10 @@
 
 - **`auto_sync.py` 以 `check=True` 运行生成器**，所以生成器任何未捕获异常都会让整条定时同步停摆。
   管线的对应方针是"降级不崩 + 必登记"，见 3.6。
+- **例外：字段名对不上时停线**。`upstream_field_renamed` 非空说明管线与上游的字段名契约破裂——
+  这不是数据异常，是契约破了：`build_story.py` 据此抛 `UpstreamFieldMismatch`，
+  定时同步与 push 两条路都停在构建，不会把降级后的条件标签推上线，等人改
+  `pipeline/conditions.py` 的字段声明。
 - **单元测试必须全量**。历史上 CI 只跑 `test_release_gate.py` + `test_changelog.py`，
   导致新增的测试文件在流水线里等于没测；2026-10-10 起改为 `pytest tests/story tests/automation -q`。
   新增测试文件时不需要改 workflow，但**别再把列表改回白名单**。

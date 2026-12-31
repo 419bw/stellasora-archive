@@ -11,6 +11,7 @@
 
 本模块不碰文件系统、不依赖管线其他模块（无环），可被任意层注入。
 """
+import json
 import logging
 
 logger = logging.getLogger(__name__)
@@ -41,6 +42,7 @@ CATEGORIES = {
     'condition_choice_option_missing': ('list', '历史条件的选项序号越界或为空，该项已跳过'),
     'condition_be_case_unknown': ('list', 'CheckBE/CheckBECase 解析异常：档位号越界、章号查不到、组内 range 不一致'),
     'condition_row_malformed': ('list', 'Story/StoryCondition/StoryEvidence 行结构异常（缺主键或字段类型不符），已跳过'),
+    'upstream_field_renamed': ('list', '上游表字段改名或结构变化：按值识别出的 id 比按声明字段名取到的多（字段名对不上，相关条件标签已降级）'),
 }
 
 
@@ -122,10 +124,17 @@ class Diagnostics:
         return sum(self._counts.get(category, {}).values())
 
     def entries(self, category):
-        """列表类条目，按去重键排序的副本。"""
+        """列表类条目，按去重键排序的副本。
+
+        排序键取「条目本身的 JSON 序列化」而非内部去重键元组：校验器
+        （tests/story/validate_story.py 的 P 契约）只能看到侧车文件，只能按
+        同一口径重算顺序。两边口径必须一致——内部元组按 int 比 idx、JSON 按
+        字符串比，"idx": 100 会排在 "idx": 46 前面，条目一多就错位。
+        """
         self._shape(category)
         return [dict(v) if isinstance(v, dict) else v
-                for _k, v in sorted(self._lists.get(category, {}).items())]
+                for _k, v in sorted(self._lists.get(category, {}).items(),
+                                   key=lambda kv: json.dumps(kv[1], ensure_ascii=False))]
 
     def as_dict(self):
         """按 CATEGORIES 声明序输出整份侧车 payload（不含 note）。"""
@@ -157,3 +166,21 @@ class Diagnostics:
 
     def __repr__(self):
         return 'Diagnostics(%s)' % ', '.join('%s=%s' % kv for kv in sorted(self.nonzero().items()))
+
+
+class UpstreamFieldMismatch(RuntimeError):
+    """上游字段名与本仓库的声明对不上：条件标签已降级，产物不可发布。"""
+
+
+def assert_no_field_drift(diag):
+    """上游字段名对不上就停线——这是部署闸门。
+
+    auto_sync 以 check=True 跑 build_story，这里抛异常即连带停掉同步、提交
+    与部署：降级内容不许推上线，等人改 pipeline/conditions.py 的字段声明。
+    """
+    drifted = diag.entries('upstream_field_renamed')
+    if drifted:
+        raise UpstreamFieldMismatch(
+            '上游字段名与声明对不上，%d 行条件标签已降级'
+            '（详见 _diagnostics.json 的 upstream_field_renamed）：%r'
+            % (len(drifted), drifted[:3]))

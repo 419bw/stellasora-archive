@@ -130,7 +130,7 @@ Lua 字符串里的 `\"`、`\t` 转义也没还原，直接漏进产物文本。
 
 | 指令族 | 参数形状 | 判据来源 |
 |---|---|---|
-| `IfUnlock{id}` / `IfUnlockElse{id}` / `IfUnlockEnd{id}` | `id` 是 `StoryCondition.ConditionId` | `StoryCondition` 行：`StoryId_a`（全部读过）、`StoryId_b`（任一读过）、`EvIds_a`（全部取得）/`EvIds_b`（任一取得）、`AchieveIds`、`PlayerWorldLevel` |
+| `IfUnlock{id}` / `IfUnlockElse{id}` / `IfUnlockEnd{id}` | `id` 是 `StoryCondition.ConditionId` | `StoryCondition` 行：`StoryIdA`（全部读过）、`StoryIdB`（任一读过）、`EvIdsA`（全部取得）/`EvIdsB`（任一取得）、`AchieveIds`、`PlayerWorldLevel` |
 | `IfTrue{group,kind,stem,choice_group,rule}` / `EndIf{group}` | 5 元组；`kind` 0=重大抉择 / 1=性格抉择；`rule` 形如 `A`、`A+B`、`A|C` | 回到 `stem` 剧本里那条 `SetMajorChoice`/`SetPersonalityChoice` 的选项表，`A`/`B`/`C` 是选项下标，`+` 是与，`|` 是或，数字后缀（`A2`）是"本轮至少 N 次" |
 | `CheckBE{id,start,end,threshold}` / `CheckBECase{id,case}` / `CheckBEEnd{id}` | `case` ∈ 1..4 | 按 `start`..`end` 章的终局已阅读比例分 4 档：0% / (0, threshold] / (threshold, 100%) / 100% |
 
@@ -140,9 +140,14 @@ Lua 字符串里的 `\"`、`\t` 转义也没还原，直接漏进产物文本。
 - `reading_beats(beats)` —— md / HTML / 侧车三个后端**共用**的投影：相邻且正文完全相同的分支合并成一条标记 + 多行标签。
 
 **三个容易踩的点**：
-1. `IfUnlock` 的 `StoryId_b` 是"任一"不是"全部"，`EvIds_a`/`EvIds_b` 同理，连接词分别是 `、` 和 `，或`——混用会让标签意思反了。
+1. `IfUnlock` 的 `StoryIdB` 是"任一"不是"全部"，`EvIdsA`/`EvIdsB` 同理，连接词分别是 `、` 和 `，或`——混用会让标签意思反了。
 2. `CheckBECase` 的档位标签必须由组内 `CheckBE` 的 range 生成，同组出现不同 range 会张冠李戴（已登记 `condition_be_case_unknown`）。
 3. `GetEvidence` 要反查"哪个剧本、哪个选项给的这个证据"，是全表扫描，`ConditionCatalog.evidence_sources` 用懒加载缓存，只跑一次。
+
+**上游字段名不承诺稳定**：StellaSoraData 是打包镜像，2026-12-31 上游把 `StoryId_a`/`EvIds_a` 改成 `StoryIdA`/`EvIdsA`（纯改名，值与行内位置不变）。代码若按名字取值，改名后 `row.get()` 返回 None、被兜底成空列表——条件标签退化成「条件始终成立」、活动 DAG 全空，且全程不报错。三道闸门：
+- 字段名集中声明在 `pipeline/conditions.py`（`ALL_STORY_FIELD`/`ANY_STORY_FIELD`/`ALL_EVID_FIELD`/`ANY_EVID_FIELD`），站点侧 `build_site.py` 直接 import 同一组常量，不会出现「剧情侧改了、站点侧还按旧名取值」的半改状态；
+- `pipeline/conditions.py` 的值交叉校验：按值识别出的 id 比按名字取到的多 → 登记 `upstream_field_renamed`（点名表、行、缺哪些 id）；`build_story.py` 据此抛 `UpstreamFieldMismatch` 停线——auto_sync 以 check=True 跑 build，同步、提交、部署一起停，不会把降级内容推上线；
+- `tests/story/test_upstream_fields.py` 断言本仓库依赖的上游字段名仍在上游表里存在——上游再改名即报红。这条只在 push 路径上跑；定时同步路径靠上面那道停线闸门。
 
 **查表失败的兜底**见 3.6：所有 ID 查不到都降级成可读标签并登记，不会让 build 崩。
 
