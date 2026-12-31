@@ -100,7 +100,7 @@ python tests/story/validate_site.py
 ## 最近更新记录
 
 ### 2026-12-31
-- fix: 适配上游条件表字段改名并增加停线闸门与独立对账
+- feat(events): adapt 20105 detective board, spotlight choice, and clue drawer
 
 ---
 
